@@ -1,0 +1,1516 @@
+[2026-04-30 18:11:15.044] [info] Updating Model file from 40000 to latest format...
+[2026-04-30 18:11:15.065] [info] Loaded model OpenSense_Subject from file C:\Users\mingyu\Documents\OpenSim\4.5\Models\Rajagopal_OpenSense\Rajagopal2015_opensense.osim
+[2026-04-30 18:15:38.205] [info] Heading correction computed to be 114.802 degs about ground Y.
+[2026-04-30 18:15:38.208] [info] Processing torso_imu
+[2026-04-30 18:15:38.208] [info] Computed offset for torso_imu
+[2026-04-30 18:15:38.209] [info] Offset is 
+[0.31337,0.00227892,0.949628]
+[0.94644,0.0811645,-0.312513]
+[-0.0777882,0.996698,0.0232777]
+
+[2026-04-30 18:15:38.209] [info] Creating offset frame for torso_imu
+[2026-04-30 18:15:38.211] [info] Added offset frame for torso_imu.
+[2026-04-30 18:15:38.211] [info] torso_imu offset computed from torso_imu data from file.
+[2026-04-30 18:15:38.211] [info] Processing pelvis_imu
+[2026-04-30 18:15:38.211] [info] Computed offset for pelvis_imu
+[2026-04-30 18:15:38.211] [info] Offset is 
+[0.279164,0.0276179,0.959846]
+[0.957527,0.0671338,-0.280421]
+[-0.0721828,0.997362,-0.00770355]
+
+[2026-04-30 18:15:38.211] [info] Creating offset frame for pelvis_imu
+[2026-04-30 18:15:38.212] [info] Added offset frame for pelvis_imu.
+[2026-04-30 18:15:38.212] [info] pelvis_imu offset computed from pelvis_imu data from file.
+[2026-04-30 18:15:38.212] [info] Processing tibia_r_imu
+[2026-04-30 18:15:38.212] [info] Computed offset for tibia_r_imu
+[2026-04-30 18:15:38.212] [info] Offset is 
+[0.0937869,0.972394,-0.213668]
+[0.989909,-0.113978,-0.0842017]
+[-0.106231,-0.203614,-0.973271]
+
+[2026-04-30 18:15:38.212] [info] Creating offset frame for tibia_r_imu
+[2026-04-30 18:15:38.212] [info] Added offset frame for tibia_r_imu.
+[2026-04-30 18:15:38.212] [info] tibia_r_imu offset computed from tibia_r_imu data from file.
+[2026-04-30 18:15:38.212] [info] Processing femur_r_imu
+[2026-04-30 18:15:38.212] [info] Computed offset for femur_r_imu
+[2026-04-30 18:15:38.212] [info] Offset is 
+[-0.0389089,0.962441,-0.268689]
+[0.996553,0.0570898,0.0601841]
+[0.0732631,-0.265422,-0.961345]
+
+[2026-04-30 18:15:38.212] [info] Creating offset frame for femur_r_imu
+[2026-04-30 18:15:38.213] [info] Added offset frame for femur_r_imu.
+[2026-04-30 18:15:38.213] [info] femur_r_imu offset computed from femur_r_imu data from file.
+[2026-04-30 18:15:38.213] [info] Processing tibia_l_imu
+[2026-04-30 18:15:38.213] [info] Computed offset for tibia_l_imu
+[2026-04-30 18:15:38.213] [info] Offset is 
+[0.0968823,-0.932452,0.348062]
+[0.992984,0.0667322,-0.0976203]
+[0.0677993,0.355078,0.932375]
+
+[2026-04-30 18:15:38.213] [info] Creating offset frame for tibia_l_imu
+[2026-04-30 18:15:38.213] [info] Added offset frame for tibia_l_imu.
+[2026-04-30 18:15:38.213] [info] tibia_l_imu offset computed from tibia_l_imu data from file.
+[2026-04-30 18:15:38.213] [info] Processing femur_l_imu
+[2026-04-30 18:15:38.213] [info] Computed offset for femur_l_imu
+[2026-04-30 18:15:38.213] [info] Offset is 
+[0.157792,-0.977707,0.138533]
+[0.985443,0.164899,0.0413474]
+[-0.0632697,0.129993,0.989494]
+
+[2026-04-30 18:15:38.213] [info] Creating offset frame for femur_l_imu
+[2026-04-30 18:15:38.214] [info] Added offset frame for femur_l_imu.
+[2026-04-30 18:15:38.214] [info] femur_l_imu offset computed from femur_l_imu data from file.
+[2026-04-30 18:15:38.214] [info] Processing calcn_r_imu
+[2026-04-30 18:15:38.214] [info] Computed offset for calcn_r_imu
+[2026-04-30 18:15:38.214] [info] Offset is 
+[0.106974,0.840858,-0.53058]
+[0.052645,-0.537683,-0.841502]
+[-0.992867,0.0620862,-0.101785]
+
+[2026-04-30 18:15:38.214] [info] Creating offset frame for calcn_r_imu
+[2026-04-30 18:15:38.214] [info] Added offset frame for calcn_r_imu.
+[2026-04-30 18:15:38.214] [info] calcn_r_imu offset computed from calcn_r_imu data from file.
+[2026-04-30 18:15:38.214] [info] Processing calcn_l_imu
+[2026-04-30 18:15:38.214] [info] Computed offset for calcn_l_imu
+[2026-04-30 18:15:38.214] [info] Offset is 
+[0.0812102,-0.865178,-0.494845]
+[0.00919381,0.497114,-0.867636]
+[0.996655,0.0659114,0.048325]
+
+[2026-04-30 18:15:38.214] [info] Creating offset frame for calcn_l_imu
+[2026-04-30 18:15:38.215] [info] Added offset frame for calcn_l_imu.
+[2026-04-30 18:15:38.215] [info] calcn_l_imu offset computed from calcn_l_imu data from file.
+[2026-04-30 18:17:38.844] [info] Loading orientations as quaternions from 'C:\Users\mingyu\Documents\OpenSim\4.5\Models\Rajagopal_OpenSense\walking_orientations.sto'...
+[2026-04-30 18:17:38.851] [info] InverseKinematicsSolver found 8 model frames to track.
+[2026-04-30 18:17:38.906] [info] Solved at time: 10.51 s
+[2026-04-30 18:17:38.914] [warning] Coordinate.setValue:  coordinate lumbar_bending is locked. Unable to change its value.
+[2026-04-30 18:17:38.914] [warning] Coordinate.setValue:  coordinate elbow_flex_r is locked. Unable to change its value.
+[2026-04-30 18:17:38.914] [warning] Coordinate.setValue:  coordinate pro_sup_r is locked. Unable to change its value.
+[2026-04-30 18:17:38.914] [warning] Coordinate.setValue:  coordinate elbow_flex_l is locked. Unable to change its value.
+[2026-04-30 18:17:38.914] [warning] Coordinate.setValue:  coordinate pro_sup_l is locked. Unable to change its value.
+[2026-04-30 18:17:38.947] [info] Solved at time: 10.52 s
+[2026-04-30 18:17:38.962] [info] Solved at time: 10.53 s
+[2026-04-30 18:17:38.979] [info] Solved at time: 10.54 s
+[2026-04-30 18:17:38.989] [info] Solved at time: 10.55 s
+[2026-04-30 18:17:39.007] [info] Solved at time: 10.56 s
+[2026-04-30 18:17:39.027] [info] Solved at time: 10.57 s
+[2026-04-30 18:17:39.041] [info] Solved at time: 10.58 s
+[2026-04-30 18:17:39.056] [info] Solved at time: 10.59 s
+[2026-04-30 18:17:39.067] [info] Solved at time: 10.6 s
+[2026-04-30 18:17:39.083] [info] Solved at time: 10.61 s
+[2026-04-30 18:17:39.096] [info] Solved at time: 10.62 s
+[2026-04-30 18:17:39.108] [info] Solved at time: 10.63 s
+[2026-04-30 18:17:39.121] [info] Solved at time: 10.64 s
+[2026-04-30 18:17:39.129] [info] Solved at time: 10.65 s
+[2026-04-30 18:17:39.145] [info] Solved at time: 10.66 s
+[2026-04-30 18:17:39.168] [info] Solved at time: 10.67 s
+[2026-04-30 18:17:39.190] [info] Solved at time: 10.68 s
+[2026-04-30 18:17:39.202] [info] Solved at time: 10.69 s
+[2026-04-30 18:17:39.213] [info] Solved at time: 10.7 s
+[2026-04-30 18:17:39.228] [info] Solved at time: 10.71 s
+[2026-04-30 18:17:39.240] [info] Solved at time: 10.72 s
+[2026-04-30 18:17:39.251] [info] Solved at time: 10.73 s
+[2026-04-30 18:17:39.265] [info] Solved at time: 10.74 s
+[2026-04-30 18:17:39.279] [info] Solved at time: 10.75 s
+[2026-04-30 18:17:39.300] [info] Solved at time: 10.76 s
+[2026-04-30 18:17:39.310] [info] Solved at time: 10.77 s
+[2026-04-30 18:17:39.322] [info] Solved at time: 10.78 s
+[2026-04-30 18:17:39.333] [info] Solved at time: 10.79 s
+[2026-04-30 18:17:39.343] [info] Solved at time: 10.8 s
+[2026-04-30 18:17:39.355] [info] Solved at time: 10.81 s
+[2026-04-30 18:17:39.365] [info] Solved at time: 10.82 s
+[2026-04-30 18:17:39.366] [warning] Coordinate.setValue:  coordinate subtalar_angle_r is locked. Unable to change its value.
+[2026-04-30 18:17:39.366] [warning] Coordinate.setValue:  coordinate mtp_angle_r is locked. Unable to change its value.
+[2026-04-30 18:17:39.366] [warning] Coordinate.setValue:  coordinate subtalar_angle_l is locked. Unable to change its value.
+[2026-04-30 18:17:39.366] [warning] Coordinate.setValue:  coordinate mtp_angle_l is locked. Unable to change its value.
+[2026-04-30 18:17:39.366] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-04-30 18:17:39.366] [warning] Coordinate.setValue:  coordinate lumbar_rotation is locked. Unable to change its value.
+[2026-04-30 18:17:39.366] [warning] Coordinate.setValue:  coordinate arm_flex_r is locked. Unable to change its value.
+[2026-04-30 18:17:39.366] [warning] Coordinate.setValue:  coordinate arm_add_r is locked. Unable to change its value.
+[2026-04-30 18:17:39.366] [warning] Coordinate.setValue:  coordinate arm_rot_r is locked. Unable to change its value.
+[2026-04-30 18:17:39.366] [warning] Coordinate.setValue:  coordinate wrist_flex_r is locked. Unable to change its value.
+[2026-04-30 18:17:39.366] [warning] Coordinate.setValue:  coordinate wrist_dev_r is locked. Unable to change its value.
+[2026-04-30 18:17:39.366] [warning] Coordinate.setValue:  coordinate arm_flex_l is locked. Unable to change its value.
+[2026-04-30 18:17:39.366] [warning] Coordinate.setValue:  coordinate arm_add_l is locked. Unable to change its value.
+[2026-04-30 18:17:39.366] [warning] Coordinate.setValue:  coordinate arm_rot_l is locked. Unable to change its value.
+[2026-04-30 18:17:39.366] [warning] Coordinate.setValue:  coordinate wrist_flex_l is locked. Unable to change its value.
+[2026-04-30 18:17:39.366] [warning] Coordinate.setValue:  coordinate wrist_dev_l is locked. Unable to change its value.
+[2026-04-30 18:17:39.378] [info] Solved at time: 10.83 s
+[2026-04-30 18:17:39.385] [info] Solved at time: 10.84 s
+[2026-04-30 18:17:39.396] [info] Solved at time: 10.85 s
+[2026-04-30 18:17:39.408] [info] Solved at time: 10.86 s
+[2026-04-30 18:17:39.422] [info] Solved at time: 10.87 s
+[2026-04-30 18:17:39.436] [info] Solved at time: 10.88 s
+[2026-04-30 18:17:39.451] [info] Solved at time: 10.89 s
+[2026-04-30 18:17:39.465] [info] Solved at time: 10.9 s
+[2026-04-30 18:17:39.479] [info] Solved at time: 10.91 s
+[2026-04-30 18:17:39.493] [info] Solved at time: 10.92 s
+[2026-04-30 18:17:39.518] [info] Solved at time: 10.93 s
+[2026-04-30 18:17:39.536] [info] Solved at time: 10.94 s
+[2026-04-30 18:17:39.547] [info] Solved at time: 10.95 s
+[2026-04-30 18:17:39.561] [info] Solved at time: 10.96 s
+[2026-04-30 18:17:39.586] [info] Solved at time: 10.97 s
+[2026-04-30 18:17:39.608] [info] Solved at time: 10.98 s
+[2026-04-30 18:17:39.624] [info] Solved at time: 10.99 s
+[2026-04-30 18:17:39.639] [info] Solved at time: 11.0 s
+[2026-04-30 18:17:39.651] [info] Solved at time: 11.01 s
+[2026-04-30 18:17:39.666] [info] Solved at time: 11.02 s
+[2026-04-30 18:17:39.687] [info] Solved at time: 11.03 s
+[2026-04-30 18:17:39.702] [info] Solved at time: 11.04 s
+[2026-04-30 18:17:39.716] [info] Solved at time: 11.05 s
+[2026-04-30 18:17:39.733] [info] Solved at time: 11.06 s
+[2026-04-30 18:17:39.745] [info] Solved at time: 11.07 s
+[2026-04-30 18:17:39.762] [info] Solved at time: 11.08 s
+[2026-04-30 18:17:39.781] [info] Solved at time: 11.09 s
+[2026-04-30 18:17:39.797] [info] Solved at time: 11.1 s
+[2026-04-30 18:17:39.811] [info] Solved at time: 11.11 s
+[2026-04-30 18:17:39.826] [info] Solved at time: 11.12 s
+[2026-04-30 18:17:39.837] [info] Solved at time: 11.13 s
+[2026-04-30 18:17:39.845] [info] Solved at time: 11.14 s
+[2026-04-30 18:17:39.853] [info] Solved at time: 11.15 s
+[2026-04-30 18:17:39.862] [info] Solved at time: 11.16 s
+[2026-04-30 18:17:39.884] [info] Solved at time: 11.17 s
+[2026-04-30 18:17:39.892] [info] Solved at time: 11.18 s
+[2026-04-30 18:17:39.909] [info] Solved at time: 11.19 s
+[2026-04-30 18:17:39.924] [info] Solved at time: 11.2 s
+[2026-04-30 18:17:39.938] [info] Solved at time: 11.21 s
+[2026-04-30 18:17:39.956] [info] Solved at time: 11.22 s
+[2026-04-30 18:17:39.972] [info] Solved at time: 11.23 s
+[2026-04-30 18:17:39.992] [info] Solved at time: 11.24 s
+[2026-04-30 18:17:40.011] [info] Solved at time: 11.25 s
+[2026-04-30 18:17:40.028] [info] Solved at time: 11.26 s
+[2026-04-30 18:17:40.042] [info] Solved at time: 11.27 s
+[2026-04-30 18:17:40.061] [info] Solved at time: 11.28 s
+[2026-04-30 18:17:40.082] [info] Solved at time: 11.29 s
+[2026-04-30 18:17:40.100] [info] Solved at time: 11.3 s
+[2026-04-30 18:17:40.120] [info] Solved at time: 11.31 s
+[2026-04-30 18:17:40.134] [info] Solved at time: 11.32 s
+[2026-04-30 18:17:40.146] [info] Solved at time: 11.33 s
+[2026-04-30 18:17:40.162] [info] Solved at time: 11.34 s
+[2026-04-30 18:17:40.180] [info] Solved at time: 11.35 s
+[2026-04-30 18:17:40.198] [info] Solved at time: 11.36 s
+[2026-04-30 18:17:40.211] [info] Solved at time: 11.37 s
+[2026-04-30 18:17:40.230] [info] Solved at time: 11.38 s
+[2026-04-30 18:17:40.244] [info] Solved at time: 11.39 s
+[2026-04-30 18:17:40.260] [info] Solved at time: 11.4 s
+[2026-04-30 18:17:40.277] [info] Solved at time: 11.41 s
+[2026-04-30 18:17:40.293] [info] Solved at time: 11.42 s
+[2026-04-30 18:17:40.311] [info] Solved at time: 11.43 s
+[2026-04-30 18:17:40.327] [info] Solved at time: 11.44 s
+[2026-04-30 18:17:40.345] [info] Solved at time: 11.45 s
+[2026-04-30 18:17:40.355] [info] Solved at time: 11.46 s
+[2026-04-30 18:17:40.373] [info] Solved at time: 11.47 s
+[2026-04-30 18:17:40.389] [info] Solved at time: 11.48 s
+[2026-04-30 18:17:40.403] [info] Solved at time: 11.49 s
+[2026-04-30 18:17:40.418] [info] Solved at time: 11.5 s
+[2026-04-30 18:17:40.437] [info] Solved at time: 11.51 s
+[2026-04-30 18:17:40.448] [info] Solved at time: 11.52 s
+[2026-04-30 18:17:40.463] [info] Solved at time: 11.53 s
+[2026-04-30 18:17:40.477] [info] Solved at time: 11.54 s
+[2026-04-30 18:17:40.493] [info] Solved at time: 11.55 s
+[2026-04-30 18:17:40.508] [info] Solved at time: 11.56 s
+[2026-04-30 18:17:40.522] [info] Solved at time: 11.57 s
+[2026-04-30 18:17:40.528] [info] Solved at time: 11.58 s
+[2026-04-30 18:17:40.539] [info] Solved at time: 11.59 s
+[2026-04-30 18:17:40.554] [info] Solved at time: 11.6 s
+[2026-04-30 18:17:40.567] [info] Solved at time: 11.61 s
+[2026-04-30 18:17:40.596] [info] Solved at time: 11.62 s
+[2026-04-30 18:17:40.613] [info] Solved at time: 11.63 s
+[2026-04-30 18:17:40.628] [info] Solved at time: 11.64 s
+[2026-04-30 18:17:40.643] [info] Solved at time: 11.65 s
+[2026-04-30 18:17:40.661] [info] Solved at time: 11.66 s
+[2026-04-30 18:17:40.683] [info] Solved at time: 11.67 s
+[2026-04-30 18:17:40.697] [info] Solved at time: 11.68 s
+[2026-04-30 18:17:40.722] [info] Solved at time: 11.69 s
+[2026-04-30 18:17:40.735] [info] Solved at time: 11.7 s
+[2026-04-30 18:17:40.750] [info] Solved at time: 11.71 s
+[2026-04-30 18:17:40.764] [info] Solved at time: 11.72 s
+[2026-04-30 18:17:40.784] [info] Solved at time: 11.73 s
+[2026-04-30 18:17:40.801] [info] Solved at time: 11.74 s
+[2026-04-30 18:17:40.818] [info] Solved at time: 11.75 s
+[2026-04-30 18:17:40.842] [info] Solved at time: 11.76 s
+[2026-04-30 18:17:40.856] [info] Solved at time: 11.77 s
+[2026-04-30 18:17:40.871] [info] Solved at time: 11.78 s
+[2026-04-30 18:17:40.882] [info] Solved at time: 11.79 s
+[2026-04-30 18:17:40.898] [info] Solved at time: 11.8 s
+[2026-04-30 18:17:40.915] [info] Solved at time: 11.81 s
+[2026-04-30 18:17:40.935] [info] Solved at time: 11.82 s
+[2026-04-30 18:17:40.952] [info] Solved at time: 11.83 s
+[2026-04-30 18:17:40.966] [info] Solved at time: 11.84 s
+[2026-04-30 18:17:40.978] [info] Solved at time: 11.85 s
+[2026-04-30 18:17:40.988] [info] Solved at time: 11.86 s
+[2026-04-30 18:17:40.997] [info] Solved at time: 11.87 s
+[2026-04-30 18:17:41.012] [info] Solved at time: 11.88 s
+[2026-04-30 18:17:41.021] [info] Solved at time: 11.89 s
+[2026-04-30 18:17:41.028] [info] Solved at time: 11.9 s
+[2026-04-30 18:17:41.034] [info] Solved at time: 11.91 s
+[2026-04-30 18:17:41.043] [info] Solved at time: 11.92 s
+[2026-04-30 18:17:41.054] [info] Solved at time: 11.93 s
+[2026-04-30 18:17:41.072] [info] Solved at time: 11.94 s
+[2026-04-30 18:17:41.082] [info] Solved at time: 11.95 s
+[2026-04-30 18:17:41.101] [info] Solved at time: 11.96 s
+[2026-04-30 18:17:41.112] [info] Solved at time: 11.97 s
+[2026-04-30 18:17:41.130] [info] Solved at time: 11.98 s
+[2026-04-30 18:17:41.144] [info] Solved at time: 11.99 s
+[2026-04-30 18:17:41.154] [info] Solved at time: 12.0 s
+[2026-04-30 18:17:41.173] [info] Solved at time: 12.01 s
+[2026-04-30 18:17:41.191] [info] Solved at time: 12.02 s
+[2026-04-30 18:17:41.207] [info] Solved at time: 12.03 s
+[2026-04-30 18:17:41.224] [info] Solved at time: 12.04 s
+[2026-04-30 18:17:41.238] [info] Solved at time: 12.05 s
+[2026-04-30 18:17:41.254] [info] Solved at time: 12.06 s
+[2026-04-30 18:17:41.267] [info] Solved at time: 12.07 s
+[2026-04-30 18:17:41.283] [info] Solved at time: 12.08 s
+[2026-04-30 18:17:41.303] [info] Solved at time: 12.09 s
+[2026-04-30 18:17:41.317] [info] Solved at time: 12.1 s
+[2026-04-30 18:17:41.328] [info] Solved at time: 12.11 s
+[2026-04-30 18:17:41.357] [info] Solved at time: 12.12 s
+[2026-04-30 18:17:41.381] [info] Solved at time: 12.13 s
+[2026-04-30 18:17:41.396] [info] Solved at time: 12.14 s
+[2026-04-30 18:17:41.413] [info] Solved at time: 12.15 s
+[2026-04-30 18:17:41.420] [info] Solved at time: 12.16 s
+[2026-04-30 18:17:41.434] [info] Solved at time: 12.17 s
+[2026-04-30 18:17:41.446] [info] Solved at time: 12.18 s
+[2026-04-30 18:17:41.461] [info] Solved at time: 12.19 s
+[2026-04-30 18:17:41.479] [info] Solved at time: 12.2 s
+[2026-04-30 18:17:41.494] [info] Solved at time: 12.21 s
+[2026-04-30 18:17:41.509] [info] Solved at time: 12.22 s
+[2026-04-30 18:17:41.519] [info] Solved at time: 12.23 s
+[2026-04-30 18:17:41.532] [info] Solved at time: 12.24 s
+[2026-04-30 18:17:41.546] [info] Solved at time: 12.25 s
+[2026-04-30 18:17:41.565] [info] Solved at time: 12.26 s
+[2026-04-30 18:17:41.598] [info] Solved at time: 12.27 s
+[2026-04-30 18:17:41.607] [info] Solved at time: 12.28 s
+[2026-04-30 18:17:41.626] [info] Solved at time: 12.29 s
+[2026-04-30 18:17:41.643] [info] Solved at time: 12.3 s
+[2026-04-30 18:17:41.661] [info] Solved at time: 12.31 s
+[2026-04-30 18:17:41.679] [info] Solved at time: 12.32 s
+[2026-04-30 18:17:41.695] [info] Solved at time: 12.33 s
+[2026-04-30 18:17:41.703] [info] Solved at time: 12.34 s
+[2026-04-30 18:17:41.717] [info] Solved at time: 12.35 s
+[2026-04-30 18:17:41.732] [info] Solved at time: 12.36 s
+[2026-04-30 18:17:41.751] [info] Solved at time: 12.37 s
+[2026-04-30 18:17:41.766] [info] Solved at time: 12.38 s
+[2026-04-30 18:17:41.801] [info] Solved at time: 12.39 s
+[2026-04-30 18:17:41.812] [info] Solved at time: 12.4 s
+[2026-04-30 18:17:41.823] [info] Solved at time: 12.41 s
+[2026-04-30 18:17:41.834] [info] Solved at time: 12.42 s
+[2026-04-30 18:17:41.850] [info] Solved at time: 12.43 s
+[2026-04-30 18:17:41.860] [info] Solved at time: 12.44 s
+[2026-04-30 18:17:41.885] [info] Solved at time: 12.45 s
+[2026-04-30 18:17:41.903] [info] Solved at time: 12.46 s
+[2026-04-30 18:17:41.919] [info] Solved at time: 12.47 s
+[2026-04-30 18:17:41.940] [info] Solved at time: 12.48 s
+[2026-04-30 18:17:41.959] [info] Solved at time: 12.49 s
+[2026-04-30 18:17:41.974] [info] Solved at time: 12.5 s
+[2026-04-30 18:17:41.983] [info] Solved at time: 12.51 s
+[2026-04-30 18:17:41.996] [info] Solved at time: 12.52 s
+[2026-04-30 18:17:42.007] [info] Solved at time: 12.53 s
+[2026-04-30 18:17:42.014] [info] Solved at time: 12.54 s
+[2026-04-30 18:17:42.022] [info] Solved at time: 12.55 s
+[2026-04-30 18:17:42.036] [info] Solved at time: 12.56 s
+[2026-04-30 18:17:42.043] [info] Solved at time: 12.57 s
+[2026-04-30 18:17:42.056] [info] Solved at time: 12.58 s
+[2026-04-30 18:17:42.069] [info] Solved at time: 12.59 s
+[2026-04-30 18:17:42.085] [info] Solved at time: 12.6 s
+[2026-04-30 18:17:42.111] [info] Solved at time: 12.61 s
+[2026-04-30 18:17:42.132] [info] Solved at time: 12.62 s
+[2026-04-30 18:17:42.149] [info] Solved at time: 12.63 s
+[2026-04-30 18:17:42.163] [info] Solved at time: 12.64 s
+[2026-04-30 18:17:42.184] [info] Solved at time: 12.65 s
+[2026-04-30 18:17:42.200] [info] Solved at time: 12.66 s
+[2026-04-30 18:17:42.215] [info] Solved at time: 12.67 s
+[2026-04-30 18:17:42.226] [info] Solved at time: 12.68 s
+[2026-04-30 18:17:42.236] [info] Solved at time: 12.69 s
+[2026-04-30 18:17:42.247] [info] Solved at time: 12.7 s
+[2026-04-30 18:17:42.261] [info] Solved at time: 12.71 s
+[2026-04-30 18:17:42.276] [info] Solved at time: 12.72 s
+[2026-04-30 18:17:42.289] [info] Solved at time: 12.73 s
+[2026-04-30 18:17:42.298] [info] Solved at time: 12.74 s
+[2026-04-30 18:17:42.323] [info] Solved at time: 12.75 s
+[2026-04-30 18:17:42.340] [info] Solved at time: 12.76 s
+[2026-04-30 18:17:42.363] [info] Solved at time: 12.77 s
+[2026-04-30 18:17:42.384] [info] Solved at time: 12.78 s
+[2026-04-30 18:17:42.400] [info] Solved at time: 12.79 s
+[2026-04-30 18:17:42.416] [info] Solved at time: 12.8 s
+[2026-04-30 18:17:42.436] [info] Solved at time: 12.81 s
+[2026-04-30 18:17:42.454] [info] Solved at time: 12.82 s
+[2026-04-30 18:17:42.474] [info] Solved at time: 12.83 s
+[2026-04-30 18:17:42.487] [info] Solved at time: 12.84 s
+[2026-04-30 18:17:42.501] [info] Solved at time: 12.85 s
+[2026-04-30 18:17:42.516] [info] Solved at time: 12.86 s
+[2026-04-30 18:17:42.526] [info] Solved at time: 12.87 s
+[2026-04-30 18:17:42.546] [info] Solved at time: 12.88 s
+[2026-04-30 18:17:42.557] [info] Solved at time: 12.89 s
+[2026-04-30 18:17:42.569] [info] Solved at time: 12.9 s
+[2026-04-30 18:17:42.578] [info] Solved at time: 12.91 s
+[2026-04-30 18:17:42.588] [info] Solved at time: 12.92 s
+[2026-04-30 18:17:42.601] [info] Solved at time: 12.93 s
+[2026-04-30 18:17:42.613] [info] Solved at time: 12.94 s
+[2026-04-30 18:17:42.624] [info] Solved at time: 12.95 s
+[2026-04-30 18:17:42.636] [info] Solved at time: 12.96 s
+[2026-04-30 18:17:42.649] [info] Solved at time: 12.97 s
+[2026-04-30 18:17:42.664] [info] Solved at time: 12.98 s
+[2026-04-30 18:17:42.678] [info] Solved at time: 12.99 s
+[2026-04-30 18:17:42.691] [info] Solved at time: 13.0 s
+[2026-04-30 18:17:42.705] [info] Solved at time: 13.01 s
+[2026-04-30 18:17:42.718] [info] Solved at time: 13.02 s
+[2026-04-30 18:17:42.731] [info] Solved at time: 13.03 s
+[2026-04-30 18:17:42.749] [info] Solved at time: 13.04 s
+[2026-04-30 18:17:42.765] [info] Solved at time: 13.05 s
+[2026-04-30 18:17:42.776] [info] Solved at time: 13.06 s
+[2026-04-30 18:17:42.783] [info] Solved at time: 13.07 s
+[2026-04-30 18:17:42.791] [info] Solved at time: 13.08 s
+[2026-04-30 18:17:42.807] [info] Solved at time: 13.09 s
+[2026-04-30 18:17:42.824] [info] Solved at time: 13.1 s
+[2026-04-30 18:17:42.840] [info] Solved at time: 13.11 s
+[2026-04-30 18:17:42.863] [info] Solved at time: 13.12 s
+[2026-04-30 18:17:42.892] [info] Solved at time: 13.13 s
+[2026-04-30 18:17:42.905] [info] Solved at time: 13.14 s
+[2026-04-30 18:17:42.922] [info] Solved at time: 13.15 s
+[2026-04-30 18:17:42.937] [info] Solved at time: 13.16 s
+[2026-04-30 18:17:42.949] [info] Solved at time: 13.17 s
+[2026-04-30 18:17:42.969] [info] Solved at time: 13.18 s
+[2026-04-30 18:17:42.992] [info] Solved at time: 13.19 s
+[2026-04-30 18:17:43.013] [info] Solved at time: 13.2 s
+[2026-04-30 18:17:43.030] [info] Solved at time: 13.21 s
+[2026-04-30 18:17:43.045] [info] Solved at time: 13.22 s
+[2026-04-30 18:17:43.065] [info] Solved at time: 13.23 s
+[2026-04-30 18:17:43.079] [info] Solved at time: 13.24 s
+[2026-04-30 18:17:43.095] [info] Solved at time: 13.25 s
+[2026-04-30 18:17:43.109] [info] Solved at time: 13.26 s
+[2026-04-30 18:17:43.122] [info] Solved at time: 13.27 s
+[2026-04-30 18:17:43.132] [info] Solved at time: 13.28 s
+[2026-04-30 18:17:43.154] [info] Solved at time: 13.29 s
+[2026-04-30 18:17:43.163] [info] Solved at time: 13.3 s
+[2026-04-30 18:17:43.174] [info] Solved at time: 13.31 s
+[2026-04-30 18:17:43.187] [info] Solved at time: 13.32 s
+[2026-04-30 18:17:43.199] [info] Solved at time: 13.33 s
+[2026-04-30 18:17:43.209] [info] Solved at time: 13.34 s
+[2026-04-30 18:17:43.217] [info] Solved at time: 13.35 s
+[2026-04-30 18:17:43.227] [info] Solved at time: 13.36 s
+[2026-04-30 18:17:43.235] [info] Solved at time: 13.37 s
+[2026-04-30 18:17:43.248] [info] Solved at time: 13.38 s
+[2026-04-30 18:17:43.264] [info] Solved at time: 13.39 s
+[2026-04-30 18:17:43.287] [info] Solved at time: 13.4 s
+[2026-04-30 18:17:43.303] [info] Solved at time: 13.41 s
+[2026-04-30 18:17:43.317] [info] Solved at time: 13.42 s
+[2026-04-30 18:17:43.337] [info] Solved at time: 13.43 s
+[2026-04-30 18:17:43.361] [info] Solved at time: 13.44 s
+[2026-04-30 18:17:43.379] [info] Solved at time: 13.45 s
+[2026-04-30 18:17:43.393] [info] Solved at time: 13.46 s
+[2026-04-30 18:17:43.409] [info] Solved at time: 13.47 s
+[2026-04-30 18:17:43.429] [info] Solved at time: 13.48 s
+[2026-04-30 18:17:43.440] [info] Solved at time: 13.49 s
+[2026-04-30 18:17:43.454] [info] Solved at time: 13.5 s
+[2026-04-30 18:17:43.472] [info] Solved at time: 13.51 s
+[2026-04-30 18:17:43.496] [info] Solved at time: 13.52 s
+[2026-04-30 18:17:43.513] [info] Solved at time: 13.53 s
+[2026-04-30 18:17:43.522] [info] Solved at time: 13.54 s
+[2026-04-30 18:17:43.537] [info] Solved at time: 13.55 s
+[2026-04-30 18:17:43.559] [info] Solved at time: 13.56 s
+[2026-04-30 18:17:43.579] [info] Solved at time: 13.57 s
+[2026-04-30 18:17:43.597] [info] Solved at time: 13.58 s
+[2026-04-30 18:17:43.619] [info] Solved at time: 13.59 s
+[2026-04-30 18:17:43.629] [info] Solved at time: 13.6 s
+[2026-04-30 18:17:43.648] [info] Solved at time: 13.61 s
+[2026-04-30 18:17:43.665] [info] Solved at time: 13.62 s
+[2026-04-30 18:17:43.682] [info] Solved at time: 13.63 s
+[2026-04-30 18:17:43.700] [info] Solved at time: 13.64 s
+[2026-04-30 18:17:43.709] [info] Solved at time: 13.65 s
+[2026-04-30 18:17:43.725] [info] Solved at time: 13.66 s
+[2026-04-30 18:17:43.743] [info] Solved at time: 13.67 s
+[2026-04-30 18:17:43.758] [info] Solved at time: 13.68 s
+[2026-04-30 18:17:43.773] [info] Solved at time: 13.69 s
+[2026-04-30 18:17:43.792] [info] Solved at time: 13.7 s
+[2026-04-30 18:17:43.810] [info] Solved at time: 13.71 s
+[2026-04-30 18:17:43.826] [info] Solved at time: 13.72 s
+[2026-04-30 18:17:43.842] [info] Solved at time: 13.73 s
+[2026-04-30 18:17:43.857] [info] Solved at time: 13.74 s
+[2026-04-30 18:17:43.872] [info] Solved at time: 13.75 s
+[2026-04-30 18:17:43.899] [info] Solved at time: 13.76 s
+[2026-04-30 18:17:43.919] [info] Solved at time: 13.77 s
+[2026-04-30 18:17:43.934] [info] Solved at time: 13.78 s
+[2026-04-30 18:17:43.950] [info] Solved at time: 13.79 s
+[2026-04-30 18:17:43.967] [info] Solved at time: 13.8 s
+[2026-04-30 18:17:43.990] [info] Solved at time: 13.81 s
+[2026-04-30 18:17:44.006] [info] Solved at time: 13.82 s
+[2026-04-30 18:17:44.022] [info] Solved at time: 13.83 s
+[2026-04-30 18:17:44.037] [info] Solved at time: 13.84 s
+[2026-04-30 18:17:44.054] [info] Solved at time: 13.85 s
+[2026-04-30 18:17:44.071] [info] Solved at time: 13.86 s
+[2026-04-30 18:17:44.087] [info] Solved at time: 13.87 s
+[2026-04-30 18:17:44.096] [info] Solved at time: 13.88 s
+[2026-04-30 18:17:44.110] [info] Solved at time: 13.89 s
+[2026-04-30 18:17:44.129] [info] Solved at time: 13.9 s
+[2026-04-30 18:17:44.144] [info] Solved at time: 13.91 s
+[2026-04-30 18:17:44.158] [info] Solved at time: 13.92 s
+[2026-04-30 18:17:44.174] [info] Solved at time: 13.93 s
+[2026-04-30 18:17:44.207] [info] Solved at time: 13.94 s
+[2026-04-30 18:17:44.223] [info] Solved at time: 13.95 s
+[2026-04-30 18:17:44.242] [info] Solved at time: 13.96 s
+[2026-04-30 18:17:44.267] [info] Solved at time: 13.97 s
+[2026-04-30 18:17:44.280] [info] Solved at time: 13.98 s
+[2026-04-30 18:17:44.297] [info] Solved at time: 13.99 s
+[2026-04-30 18:17:44.319] [info] Solved at time: 14.0 s
+[2026-04-30 18:17:44.342] [info] Solved at time: 14.01 s
+[2026-04-30 18:17:44.362] [info] Solved at time: 14.02 s
+[2026-04-30 18:17:44.383] [info] Solved at time: 14.03 s
+[2026-04-30 18:17:44.403] [info] Solved at time: 14.04 s
+[2026-04-30 18:17:44.430] [info] Solved at time: 14.05 s
+[2026-04-30 18:17:44.444] [info] Solved at time: 14.06 s
+[2026-04-30 18:17:44.455] [info] Solved at time: 14.07 s
+[2026-04-30 18:17:44.469] [info] Solved at time: 14.08 s
+[2026-04-30 18:17:44.479] [info] Solved at time: 14.09 s
+[2026-04-30 18:17:44.495] [info] Solved at time: 14.1 s
+[2026-04-30 18:17:44.507] [info] Solved at time: 14.11 s
+[2026-04-30 18:17:44.520] [info] Solved at time: 14.12 s
+[2026-04-30 18:17:44.533] [info] Solved at time: 14.13 s
+[2026-04-30 18:17:44.545] [info] Solved at time: 14.14 s
+[2026-04-30 18:17:44.557] [info] Solved at time: 14.15 s
+[2026-04-30 18:17:44.571] [info] Solved at time: 14.16 s
+[2026-04-30 18:17:44.587] [info] Solved at time: 14.17 s
+[2026-04-30 18:17:44.602] [info] Solved at time: 14.18 s
+[2026-04-30 18:17:44.617] [info] Solved at time: 14.19 s
+[2026-04-30 18:17:44.629] [info] Solved at time: 14.2 s
+[2026-04-30 18:17:44.641] [info] Solved at time: 14.21 s
+[2026-04-30 18:17:44.655] [info] Solved at time: 14.22 s
+[2026-04-30 18:17:44.666] [info] Solved at time: 14.23 s
+[2026-04-30 18:17:44.679] [info] Solved at time: 14.24 s
+[2026-04-30 18:17:44.692] [info] Solved at time: 14.25 s
+[2026-04-30 18:17:44.708] [info] Solved at time: 14.26 s
+[2026-04-30 18:17:44.721] [info] Solved at time: 14.27 s
+[2026-04-30 18:17:44.740] [info] Solved at time: 14.28 s
+[2026-04-30 18:17:44.755] [info] Solved at time: 14.29 s
+[2026-04-30 18:17:44.770] [info] Solved at time: 14.3 s
+[2026-04-30 18:17:44.784] [info] Solved at time: 14.31 s
+[2026-04-30 18:17:44.802] [info] Solved at time: 14.32 s
+[2026-04-30 18:17:44.818] [info] Solved at time: 14.33 s
+[2026-04-30 18:17:44.831] [info] Solved at time: 14.34 s
+[2026-04-30 18:17:44.846] [info] Solved at time: 14.35 s
+[2026-04-30 18:17:44.863] [info] Solved at time: 14.36 s
+[2026-04-30 18:17:44.880] [info] Solved at time: 14.37 s
+[2026-04-30 18:17:44.890] [info] Solved at time: 14.38 s
+[2026-04-30 18:17:44.900] [info] Solved at time: 14.39 s
+[2026-04-30 18:17:44.907] [info] Solved at time: 14.4 s
+[2026-04-30 18:17:44.922] [info] Solved at time: 14.41 s
+[2026-04-30 18:17:44.933] [info] Solved at time: 14.42 s
+[2026-04-30 18:17:44.943] [info] Solved at time: 14.43 s
+[2026-04-30 18:17:44.956] [info] Solved at time: 14.44 s
+[2026-04-30 18:17:44.970] [info] Solved at time: 14.45 s
+[2026-04-30 18:17:44.985] [info] Solved at time: 14.46 s
+[2026-04-30 18:17:44.999] [info] Solved at time: 14.47 s
+[2026-04-30 18:17:45.013] [info] Solved at time: 14.48 s
+[2026-04-30 18:17:45.023] [info] Solved at time: 14.49 s
+[2026-04-30 18:17:45.039] [info] Solved at time: 14.5 s
+[2026-04-30 18:17:45.056] [info] Solved at time: 14.51 s
+[2026-04-30 18:17:45.072] [info] Solved at time: 14.52 s
+[2026-04-30 18:17:45.087] [info] Solved at time: 14.53 s
+[2026-04-30 18:17:45.104] [info] Solved at time: 14.54 s
+[2026-04-30 18:17:45.115] [info] Solved at time: 14.55 s
+[2026-04-30 18:17:45.131] [info] Solved at time: 14.56 s
+[2026-04-30 18:17:45.143] [info] Solved at time: 14.57 s
+[2026-04-30 18:17:45.158] [info] Solved at time: 14.58 s
+[2026-04-30 18:17:45.178] [info] Solved at time: 14.59 s
+[2026-04-30 18:17:45.195] [info] Solved at time: 14.6 s
+[2026-04-30 18:17:45.204] [info] Solved at time: 14.61 s
+[2026-04-30 18:17:45.215] [info] Solved at time: 14.62 s
+[2026-04-30 18:17:45.232] [info] Solved at time: 14.63 s
+[2026-04-30 18:17:45.247] [info] Solved at time: 14.64 s
+[2026-04-30 18:17:45.267] [info] Solved at time: 14.65 s
+[2026-04-30 18:17:45.282] [info] Solved at time: 14.66 s
+[2026-04-30 18:17:45.300] [info] Solved at time: 14.67 s
+[2026-04-30 18:17:45.318] [info] Solved at time: 14.68 s
+[2026-04-30 18:17:45.334] [info] Solved at time: 14.69 s
+[2026-04-30 18:17:45.352] [info] Solved at time: 14.7 s
+[2026-04-30 18:17:45.368] [info] Solved at time: 14.71 s
+[2026-04-30 18:17:45.385] [info] Solved at time: 14.72 s
+[2026-04-30 18:17:45.398] [info] Solved at time: 14.73 s
+[2026-04-30 18:17:45.414] [info] Solved at time: 14.74 s
+[2026-04-30 18:17:45.429] [info] Solved at time: 14.75 s
+[2026-04-30 18:17:45.440] [info] Solved at time: 14.76 s
+[2026-04-30 18:17:45.450] [info] Solved at time: 14.77 s
+[2026-04-30 18:17:45.471] [info] Solved at time: 14.78 s
+[2026-04-30 18:17:45.482] [info] Solved at time: 14.79 s
+[2026-04-30 18:17:45.495] [info] Solved at time: 14.8 s
+[2026-04-30 18:17:45.503] [info] Solved at time: 14.81 s
+[2026-04-30 18:17:45.513] [info] Solved at time: 14.82 s
+[2026-04-30 18:17:45.521] [info] Solved at time: 14.83 s
+[2026-04-30 18:17:45.535] [info] Solved at time: 14.84 s
+[2026-04-30 18:17:45.546] [info] Solved at time: 14.85 s
+[2026-04-30 18:17:45.560] [info] Solved at time: 14.86 s
+[2026-04-30 18:17:45.578] [info] Solved at time: 14.87 s
+[2026-04-30 18:17:45.597] [info] Solved at time: 14.88 s
+[2026-04-30 18:17:45.609] [info] Solved at time: 14.89 s
+[2026-04-30 18:17:45.621] [info] Solved at time: 14.9 s
+[2026-04-30 18:17:45.639] [info] Solved at time: 14.91 s
+[2026-04-30 18:17:45.651] [info] Solved at time: 14.92 s
+[2026-04-30 18:17:45.661] [info] Solved at time: 14.93 s
+[2026-04-30 18:17:45.683] [info] Solved at time: 14.94 s
+[2026-04-30 18:17:45.698] [info] Solved at time: 14.95 s
+[2026-04-30 18:17:45.719] [info] Solved at time: 14.96 s
+[2026-04-30 18:17:45.736] [info] Solved at time: 14.97 s
+[2026-04-30 18:17:45.756] [info] Solved at time: 14.98 s
+[2026-04-30 18:17:45.781] [info] Solved at time: 14.99 s
+[2026-04-30 18:17:45.792] [info] Solved at time: 15.0 s
+[2026-04-30 18:17:45.805] [info] Solved at time: 15.01 s
+[2026-04-30 18:17:45.821] [info] Solved at time: 15.02 s
+[2026-04-30 18:17:45.835] [info] Solved at time: 15.03 s
+[2026-04-30 18:17:45.850] [info] Solved at time: 15.04 s
+[2026-04-30 18:17:45.861] [info] Solved at time: 15.05 s
+[2026-04-30 18:17:45.875] [info] Solved at time: 15.06 s
+[2026-04-30 18:17:45.888] [info] Solved at time: 15.07 s
+[2026-04-30 18:17:45.901] [info] Solved at time: 15.08 s
+[2026-04-30 18:17:45.919] [info] Solved at time: 15.09 s
+[2026-04-30 18:17:45.938] [info] Solved at time: 15.1 s
+[2026-04-30 18:17:45.954] [info] Solved at time: 15.11 s
+[2026-04-30 18:17:45.969] [info] Solved at time: 15.12 s
+[2026-04-30 18:17:45.997] [info] Solved at time: 15.13 s
+[2026-04-30 18:17:46.014] [info] Solved at time: 15.14 s
+[2026-04-30 18:17:46.028] [info] Solved at time: 15.15 s
+[2026-04-30 18:17:46.041] [info] Solved at time: 15.16 s
+[2026-04-30 18:17:46.051] [info] Solved at time: 15.17 s
+[2026-04-30 18:17:46.066] [info] Solved at time: 15.18 s
+[2026-04-30 18:17:46.077] [info] Solved at time: 15.19 s
+[2026-04-30 18:17:46.090] [info] Solved at time: 15.2 s
+[2026-04-30 18:17:46.104] [info] Solved at time: 15.21 s
+[2026-04-30 18:17:46.116] [info] Solved at time: 15.22 s
+[2026-04-30 18:17:46.132] [info] Solved at time: 15.23 s
+[2026-04-30 18:17:46.144] [info] Solved at time: 15.24 s
+[2026-04-30 18:17:46.161] [info] Solved at time: 15.25 s
+[2026-04-30 18:17:46.176] [info] Solved at time: 15.26 s
+[2026-04-30 18:17:46.193] [info] Solved at time: 15.27 s
+[2026-04-30 18:17:46.211] [info] Solved at time: 15.28 s
+[2026-04-30 18:17:46.220] [info] Solved at time: 15.29 s
+[2026-04-30 18:17:46.227] [info] Solved at time: 15.3 s
+[2026-04-30 18:17:46.240] [info] Solved at time: 15.31 s
+[2026-04-30 18:17:46.250] [info] Solved at time: 15.32 s
+[2026-04-30 18:17:46.270] [info] Solved at time: 15.33 s
+[2026-04-30 18:17:46.285] [info] Solved at time: 15.34 s
+[2026-04-30 18:17:46.303] [info] Solved at time: 15.35 s
+[2026-04-30 18:17:46.317] [info] Solved at time: 15.36 s
+[2026-04-30 18:17:46.331] [info] Solved at time: 15.37 s
+[2026-04-30 18:17:46.346] [info] Solved at time: 15.38 s
+[2026-04-30 18:17:46.371] [info] Solved at time: 15.39 s
+[2026-04-30 18:17:46.388] [info] Solved at time: 15.4 s
+[2026-04-30 18:17:46.404] [info] Solved at time: 15.41 s
+[2026-04-30 18:17:46.423] [info] Solved at time: 15.42 s
+[2026-04-30 18:17:46.443] [info] Solved at time: 15.43 s
+[2026-04-30 18:17:46.462] [info] Solved at time: 15.44 s
+[2026-04-30 18:17:46.482] [info] Solved at time: 15.45 s
+[2026-04-30 18:17:46.505] [info] Solved at time: 15.46 s
+[2026-04-30 18:17:46.532] [info] Solved at time: 15.47 s
+[2026-04-30 18:17:46.550] [info] Solved at time: 15.48 s
+[2026-04-30 18:17:46.570] [info] Solved at time: 15.49 s
+[2026-04-30 18:17:46.593] [info] Solved at time: 15.5 s
+[2026-04-30 18:17:46.610] [info] Solved at time: 15.51 s
+[2026-04-30 18:17:46.623] [info] Solved at time: 15.52 s
+[2026-04-30 18:17:46.634] [info] Solved at time: 15.53 s
+[2026-04-30 18:17:46.650] [info] Solved at time: 15.54 s
+[2026-04-30 18:17:46.671] [info] Solved at time: 15.55 s
+[2026-04-30 18:17:46.683] [info] Solved at time: 15.56 s
+[2026-04-30 18:17:46.695] [info] Solved at time: 15.57 s
+[2026-04-30 18:17:46.706] [info] Solved at time: 15.58 s
+[2026-04-30 18:17:46.723] [info] Solved at time: 15.59 s
+[2026-04-30 18:17:46.735] [info] Solved at time: 15.6 s
+[2026-04-30 18:17:46.750] [info] Solved at time: 15.61 s
+[2026-04-30 18:17:46.761] [info] Solved at time: 15.62 s
+[2026-04-30 18:17:46.775] [info] Solved at time: 15.63 s
+[2026-04-30 18:17:46.785] [info] Solved at time: 15.64 s
+[2026-04-30 18:17:46.800] [info] Solved at time: 15.65 s
+[2026-04-30 18:17:46.811] [info] Solved at time: 15.66 s
+[2026-04-30 18:17:46.826] [info] Solved at time: 15.67 s
+[2026-04-30 18:17:46.836] [info] Solved at time: 15.68 s
+[2026-04-30 18:17:46.847] [info] Solved at time: 15.69 s
+[2026-04-30 18:17:46.870] [info] Solved at time: 15.7 s
+[2026-04-30 18:17:46.889] [info] Solved at time: 15.71 s
+[2026-04-30 18:17:46.906] [info] Solved at time: 15.72 s
+[2026-04-30 18:17:46.923] [info] Solved at time: 15.73 s
+[2026-04-30 18:17:46.935] [info] Solved at time: 15.74 s
+[2026-04-30 18:17:46.943] [info] Solved at time: 15.75 s
+[2026-04-30 18:17:46.957] [info] Solved at time: 15.76 s
+[2026-04-30 18:17:46.975] [info] Solved at time: 15.77 s
+[2026-04-30 18:17:46.990] [info] Solved at time: 15.78 s
+[2026-04-30 18:17:47.004] [info] Solved at time: 15.79 s
+[2026-04-30 18:17:47.027] [info] Solved at time: 15.8 s
+[2026-04-30 18:17:47.042] [info] Solved at time: 15.81 s
+[2026-04-30 18:17:47.057] [info] Solved at time: 15.82 s
+[2026-04-30 18:17:47.072] [info] Solved at time: 15.83 s
+[2026-04-30 18:17:47.088] [info] Solved at time: 15.84 s
+[2026-04-30 18:17:47.098] [info] Solved at time: 15.85 s
+[2026-04-30 18:17:47.112] [info] Solved at time: 15.86 s
+[2026-04-30 18:17:47.124] [info] Solved at time: 15.87 s
+[2026-04-30 18:17:47.133] [info] Solved at time: 15.88 s
+[2026-04-30 18:17:47.143] [info] Solved at time: 15.89 s
+[2026-04-30 18:17:47.163] [info] Solved at time: 15.9 s
+[2026-04-30 18:17:47.183] [info] Solved at time: 15.91 s
+[2026-04-30 18:17:47.197] [info] Solved at time: 15.92 s
+[2026-04-30 18:17:47.212] [info] Solved at time: 15.93 s
+[2026-04-30 18:17:47.226] [info] Solved at time: 15.94 s
+[2026-04-30 18:17:47.242] [info] Solved at time: 15.95 s
+[2026-04-30 18:17:47.258] [info] Solved at time: 15.96 s
+[2026-04-30 18:17:47.276] [info] Solved at time: 15.97 s
+[2026-04-30 18:17:47.291] [info] Solved at time: 15.98 s
+[2026-04-30 18:17:47.301] [info] Solved at time: 15.99 s
+[2026-04-30 18:17:47.314] [info] Solved at time: 16.0 s
+[2026-04-30 18:17:47.328] [info] Solved at time: 16.01 s
+[2026-04-30 18:17:47.343] [info] Solved at time: 16.02 s
+[2026-04-30 18:17:47.357] [info] Solved at time: 16.03 s
+[2026-04-30 18:17:47.371] [info] Solved at time: 16.04 s
+[2026-04-30 18:17:47.387] [info] Solved at time: 16.05 s
+[2026-04-30 18:17:47.403] [info] Solved at time: 16.06 s
+[2026-04-30 18:17:47.416] [info] Solved at time: 16.07 s
+[2026-04-30 18:17:47.429] [info] Solved at time: 16.08 s
+[2026-04-30 18:17:47.444] [info] Solved at time: 16.09 s
+[2026-04-30 18:17:47.456] [info] Solved at time: 16.1 s
+[2026-04-30 18:17:47.470] [info] Solved at time: 16.11 s
+[2026-04-30 18:17:47.486] [info] Solved at time: 16.12 s
+[2026-04-30 18:17:47.496] [info] Solved at time: 16.13 s
+[2026-04-30 18:17:47.514] [info] Solved at time: 16.14 s
+[2026-04-30 18:17:47.529] [info] Solved at time: 16.15 s
+[2026-04-30 18:17:47.539] [info] Solved at time: 16.16 s
+[2026-04-30 18:17:47.549] [info] Solved at time: 16.17 s
+[2026-04-30 18:17:47.564] [info] Solved at time: 16.18 s
+[2026-04-30 18:17:47.578] [info] Solved at time: 16.19 s
+[2026-04-30 18:17:47.591] [info] Solved at time: 16.2 s
+[2026-04-30 18:17:47.606] [info] Solved at time: 16.21 s
+[2026-04-30 18:17:47.617] [info] Solved at time: 16.22 s
+[2026-04-30 18:17:47.629] [info] Solved at time: 16.23 s
+[2026-04-30 18:17:47.637] [info] Solved at time: 16.24 s
+[2026-04-30 18:17:47.648] [info] Solved at time: 16.25 s
+[2026-04-30 18:17:47.658] [info] Solved at time: 16.26 s
+[2026-04-30 18:17:47.678] [info] Solved at time: 16.27 s
+[2026-04-30 18:17:47.687] [info] Solved at time: 16.28 s
+[2026-04-30 18:17:47.694] [info] Solved at time: 16.29 s
+[2026-04-30 18:17:47.704] [info] Solved at time: 16.3 s
+[2026-04-30 18:17:47.716] [info] Solved at time: 16.31 s
+[2026-04-30 18:17:47.729] [info] Solved at time: 16.32 s
+[2026-04-30 18:17:47.740] [info] Solved at time: 16.33 s
+[2026-04-30 18:17:47.760] [info] Solved at time: 16.34 s
+[2026-04-30 18:17:47.774] [info] Solved at time: 16.35 s
+[2026-04-30 18:17:47.785] [info] Solved at time: 16.36 s
+[2026-04-30 18:17:47.799] [info] Solved at time: 16.37 s
+[2026-04-30 18:17:47.813] [info] Solved at time: 16.38 s
+[2026-04-30 18:17:47.828] [info] Solved at time: 16.39 s
+[2026-04-30 18:17:47.839] [info] Solved at time: 16.4 s
+[2026-04-30 18:17:47.850] [info] Solved at time: 16.41 s
+[2026-04-30 18:17:47.860] [info] Solved at time: 16.42 s
+[2026-04-30 18:17:47.872] [info] Solved at time: 16.43 s
+[2026-04-30 18:17:47.882] [info] Solved at time: 16.44 s
+[2026-04-30 18:17:47.902] [info] Solved at time: 16.45 s
+[2026-04-30 18:17:47.914] [info] Solved at time: 16.46 s
+[2026-04-30 18:17:47.925] [info] Solved at time: 16.47 s
+[2026-04-30 18:17:47.937] [info] Solved at time: 16.48 s
+[2026-04-30 18:17:47.945] [info] Solved at time: 16.49 s
+[2026-04-30 18:17:47.966] [info] Solved at time: 16.5 s
+[2026-04-30 18:17:47.986] [info] Solved at time: 16.51 s
+[2026-04-30 18:17:47.998] [info] Solved at time: 16.52 s
+[2026-04-30 18:17:48.013] [info] Solved at time: 16.53 s
+[2026-04-30 18:17:48.026] [info] Solved at time: 16.54 s
+[2026-04-30 18:17:48.039] [info] Solved at time: 16.55 s
+[2026-04-30 18:17:48.052] [info] Solved at time: 16.56 s
+[2026-04-30 18:17:48.069] [info] Solved at time: 16.57 s
+[2026-04-30 18:17:48.085] [info] Solved at time: 16.58 s
+[2026-04-30 18:17:48.100] [info] Solved at time: 16.59 s
+[2026-04-30 18:17:48.112] [info] Solved at time: 16.6 s
+[2026-04-30 18:17:48.122] [info] Solved at time: 16.61 s
+[2026-04-30 18:17:48.133] [info] Solved at time: 16.62 s
+[2026-04-30 18:17:48.147] [info] Solved at time: 16.63 s
+[2026-04-30 18:17:48.161] [info] Solved at time: 16.64 s
+[2026-04-30 18:17:48.173] [info] Solved at time: 16.65 s
+[2026-04-30 18:17:48.187] [info] Solved at time: 16.66 s
+[2026-04-30 18:17:48.199] [info] Solved at time: 16.67 s
+[2026-04-30 18:17:48.212] [info] Solved at time: 16.68 s
+[2026-04-30 18:17:48.227] [info] Solved at time: 16.69 s
+[2026-04-30 18:17:48.248] [info] Solved at time: 16.7 s
+[2026-04-30 18:17:48.276] [info] Solved at time: 16.71 s
+[2026-04-30 18:17:48.290] [info] Solved at time: 16.72 s
+[2026-04-30 18:17:48.323] [info] Solved at time: 16.73 s
+[2026-04-30 18:17:48.337] [info] Solved at time: 16.74 s
+[2026-04-30 18:17:48.349] [info] Solved at time: 16.75 s
+[2026-04-30 18:17:48.366] [info] Solved at time: 16.76 s
+[2026-04-30 18:17:48.385] [info] Solved at time: 16.77 s
+[2026-04-30 18:17:48.398] [info] Solved at time: 16.78 s
+[2026-04-30 18:17:48.415] [info] Solved at time: 16.79 s
+[2026-04-30 18:17:48.434] [info] Solved at time: 16.8 s
+[2026-04-30 18:17:48.453] [info] Solved at time: 16.81 s
+[2026-04-30 18:17:48.479] [info] Solved at time: 16.82 s
+[2026-04-30 18:17:48.499] [info] Solved at time: 16.83 s
+[2026-04-30 18:17:48.514] [info] Solved at time: 16.84 s
+[2026-04-30 18:17:48.525] [info] Solved at time: 16.85 s
+[2026-04-30 18:17:48.538] [info] Solved at time: 16.86 s
+[2026-04-30 18:17:48.554] [info] Solved at time: 16.87 s
+[2026-04-30 18:17:48.568] [info] Solved at time: 16.88 s
+[2026-04-30 18:17:48.591] [info] Solved at time: 16.89 s
+[2026-04-30 18:17:48.606] [info] Solved at time: 16.9 s
+[2026-04-30 18:17:48.622] [info] Solved at time: 16.91 s
+[2026-04-30 18:17:48.630] [info] Solved at time: 16.92 s
+[2026-04-30 18:17:48.637] [info] Solved at time: 16.93 s
+[2026-04-30 18:17:48.651] [info] Solved at time: 16.94 s
+[2026-04-30 18:17:48.667] [info] Solved at time: 16.95 s
+[2026-04-30 18:17:48.692] [info] Solved at time: 16.96 s
+[2026-04-30 18:17:48.706] [info] Solved at time: 16.97 s
+[2026-04-30 18:17:48.719] [info] Solved at time: 16.98 s
+[2026-04-30 18:17:48.734] [info] Solved at time: 16.99 s
+[2026-04-30 18:17:48.751] [info] Solved at time: 17.0 s
+[2026-04-30 18:17:48.783] [info] Wrote IK with IMU tracking results to: 'walking_motion.sto'.
+[2026-04-30 18:23:55.176] [info] Updating Model file from 40000 to latest format...
+[2026-04-30 18:23:55.182] [info] Loaded model OpenSense_Subject from file C:\Users\mingyu\Documents\OpenSim\4.5\Models\Rajagopal_OpenSense\Rajagopal2015_opensense.osim
+[2026-04-30 18:24:25.159] [info] Heading correction computed to be 114.802 degs about ground Y.
+[2026-04-30 18:24:25.160] [info] Processing torso_imu
+[2026-04-30 18:24:25.160] [info] Computed offset for torso_imu
+[2026-04-30 18:24:25.160] [info] Offset is 
+[0.31337,0.00227892,0.949628]
+[0.94644,0.0811645,-0.312513]
+[-0.0777882,0.996698,0.0232777]
+
+[2026-04-30 18:24:25.160] [info] Creating offset frame for torso_imu
+[2026-04-30 18:24:25.161] [info] Added offset frame for torso_imu.
+[2026-04-30 18:24:25.161] [info] torso_imu offset computed from torso_imu data from file.
+[2026-04-30 18:24:25.161] [info] Processing pelvis_imu
+[2026-04-30 18:24:25.161] [info] Computed offset for pelvis_imu
+[2026-04-30 18:24:25.161] [info] Offset is 
+[0.279164,0.0276179,0.959846]
+[0.957527,0.0671338,-0.280421]
+[-0.0721828,0.997362,-0.00770355]
+
+[2026-04-30 18:24:25.161] [info] Creating offset frame for pelvis_imu
+[2026-04-30 18:24:25.162] [info] Added offset frame for pelvis_imu.
+[2026-04-30 18:24:25.162] [info] pelvis_imu offset computed from pelvis_imu data from file.
+[2026-04-30 18:24:25.162] [info] Processing tibia_r_imu
+[2026-04-30 18:24:25.162] [info] Computed offset for tibia_r_imu
+[2026-04-30 18:24:25.162] [info] Offset is 
+[0.0937869,0.972394,-0.213668]
+[0.989909,-0.113978,-0.0842017]
+[-0.106231,-0.203614,-0.973271]
+
+[2026-04-30 18:24:25.162] [info] Creating offset frame for tibia_r_imu
+[2026-04-30 18:24:25.162] [info] Added offset frame for tibia_r_imu.
+[2026-04-30 18:24:25.162] [info] tibia_r_imu offset computed from tibia_r_imu data from file.
+[2026-04-30 18:24:25.162] [info] Processing femur_r_imu
+[2026-04-30 18:24:25.162] [info] Computed offset for femur_r_imu
+[2026-04-30 18:24:25.162] [info] Offset is 
+[-0.0389089,0.962441,-0.268689]
+[0.996553,0.0570898,0.0601841]
+[0.0732631,-0.265422,-0.961345]
+
+[2026-04-30 18:24:25.162] [info] Creating offset frame for femur_r_imu
+[2026-04-30 18:24:25.163] [info] Added offset frame for femur_r_imu.
+[2026-04-30 18:24:25.163] [info] femur_r_imu offset computed from femur_r_imu data from file.
+[2026-04-30 18:24:25.163] [info] Processing tibia_l_imu
+[2026-04-30 18:24:25.163] [info] Computed offset for tibia_l_imu
+[2026-04-30 18:24:25.163] [info] Offset is 
+[0.0968823,-0.932452,0.348062]
+[0.992984,0.0667322,-0.0976203]
+[0.0677993,0.355078,0.932375]
+
+[2026-04-30 18:24:25.163] [info] Creating offset frame for tibia_l_imu
+[2026-04-30 18:24:25.164] [info] Added offset frame for tibia_l_imu.
+[2026-04-30 18:24:25.164] [info] tibia_l_imu offset computed from tibia_l_imu data from file.
+[2026-04-30 18:24:25.164] [info] Processing femur_l_imu
+[2026-04-30 18:24:25.164] [info] Computed offset for femur_l_imu
+[2026-04-30 18:24:25.164] [info] Offset is 
+[0.157792,-0.977707,0.138533]
+[0.985443,0.164899,0.0413474]
+[-0.0632697,0.129993,0.989494]
+
+[2026-04-30 18:24:25.164] [info] Creating offset frame for femur_l_imu
+[2026-04-30 18:24:25.164] [info] Added offset frame for femur_l_imu.
+[2026-04-30 18:24:25.164] [info] femur_l_imu offset computed from femur_l_imu data from file.
+[2026-04-30 18:24:25.164] [info] Processing calcn_r_imu
+[2026-04-30 18:24:25.164] [info] Computed offset for calcn_r_imu
+[2026-04-30 18:24:25.164] [info] Offset is 
+[0.106974,0.840858,-0.53058]
+[0.052645,-0.537683,-0.841502]
+[-0.992867,0.0620862,-0.101785]
+
+[2026-04-30 18:24:25.164] [info] Creating offset frame for calcn_r_imu
+[2026-04-30 18:24:25.165] [info] Added offset frame for calcn_r_imu.
+[2026-04-30 18:24:25.165] [info] calcn_r_imu offset computed from calcn_r_imu data from file.
+[2026-04-30 18:24:25.165] [info] Processing calcn_l_imu
+[2026-04-30 18:24:25.165] [info] Computed offset for calcn_l_imu
+[2026-04-30 18:24:25.165] [info] Offset is 
+[0.0812102,-0.865178,-0.494845]
+[0.00919381,0.497114,-0.867636]
+[0.996655,0.0659114,0.048325]
+
+[2026-04-30 18:24:25.165] [info] Creating offset frame for calcn_l_imu
+[2026-04-30 18:24:25.165] [info] Added offset frame for calcn_l_imu.
+[2026-04-30 18:24:25.166] [info] calcn_l_imu offset computed from calcn_l_imu data from file.
+[2026-04-30 18:29:26.305] [info] Loading orientations as quaternions from 'C:\Users\mingyu\Documents\OpenSim\4.5\Models\Rajagopal_OpenSense\walking_orientations.sto'...
+[2026-04-30 18:29:26.314] [info] InverseKinematicsSolver found 8 model frames to track.
+[2026-04-30 18:29:26.342] [info] Solved at time: 10.51 s
+[2026-04-30 18:29:26.342] [warning] Coordinate.setValue:  coordinate lumbar_bending is locked. Unable to change its value.
+[2026-04-30 18:29:26.342] [warning] Coordinate.setValue:  coordinate elbow_flex_r is locked. Unable to change its value.
+[2026-04-30 18:29:26.342] [warning] Coordinate.setValue:  coordinate pro_sup_r is locked. Unable to change its value.
+[2026-04-30 18:29:26.342] [warning] Coordinate.setValue:  coordinate elbow_flex_l is locked. Unable to change its value.
+[2026-04-30 18:29:26.342] [warning] Coordinate.setValue:  coordinate pro_sup_l is locked. Unable to change its value.
+[2026-04-30 18:29:26.366] [info] Solved at time: 10.52 s
+[2026-04-30 18:29:26.377] [info] Solved at time: 10.53 s
+[2026-04-30 18:29:26.389] [info] Solved at time: 10.54 s
+[2026-04-30 18:29:26.399] [info] Solved at time: 10.55 s
+[2026-04-30 18:29:26.418] [info] Solved at time: 10.56 s
+[2026-04-30 18:29:26.421] [warning] Coordinate.setValue:  coordinate subtalar_angle_r is locked. Unable to change its value.
+[2026-04-30 18:29:26.421] [warning] Coordinate.setValue:  coordinate mtp_angle_r is locked. Unable to change its value.
+[2026-04-30 18:29:26.421] [warning] Coordinate.setValue:  coordinate subtalar_angle_l is locked. Unable to change its value.
+[2026-04-30 18:29:26.421] [warning] Coordinate.setValue:  coordinate mtp_angle_l is locked. Unable to change its value.
+[2026-04-30 18:29:26.421] [warning] Coordinate.setValue:  coordinate lumbar_extension is locked. Unable to change its value.
+[2026-04-30 18:29:26.421] [warning] Coordinate.setValue:  coordinate lumbar_rotation is locked. Unable to change its value.
+[2026-04-30 18:29:26.421] [warning] Coordinate.setValue:  coordinate arm_flex_r is locked. Unable to change its value.
+[2026-04-30 18:29:26.421] [warning] Coordinate.setValue:  coordinate arm_add_r is locked. Unable to change its value.
+[2026-04-30 18:29:26.421] [warning] Coordinate.setValue:  coordinate arm_rot_r is locked. Unable to change its value.
+[2026-04-30 18:29:26.421] [warning] Coordinate.setValue:  coordinate wrist_flex_r is locked. Unable to change its value.
+[2026-04-30 18:29:26.422] [warning] Coordinate.setValue:  coordinate wrist_dev_r is locked. Unable to change its value.
+[2026-04-30 18:29:26.422] [warning] Coordinate.setValue:  coordinate arm_flex_l is locked. Unable to change its value.
+[2026-04-30 18:29:26.422] [warning] Coordinate.setValue:  coordinate arm_add_l is locked. Unable to change its value.
+[2026-04-30 18:29:26.422] [warning] Coordinate.setValue:  coordinate arm_rot_l is locked. Unable to change its value.
+[2026-04-30 18:29:26.422] [warning] Coordinate.setValue:  coordinate wrist_flex_l is locked. Unable to change its value.
+[2026-04-30 18:29:26.422] [warning] Coordinate.setValue:  coordinate wrist_dev_l is locked. Unable to change its value.
+[2026-04-30 18:29:26.443] [info] Solved at time: 10.57 s
+[2026-04-30 18:29:26.457] [info] Solved at time: 10.58 s
+[2026-04-30 18:29:26.471] [info] Solved at time: 10.59 s
+[2026-04-30 18:29:26.482] [info] Solved at time: 10.6 s
+[2026-04-30 18:29:26.496] [info] Solved at time: 10.61 s
+[2026-04-30 18:29:26.507] [info] Solved at time: 10.62 s
+[2026-04-30 18:29:26.520] [info] Solved at time: 10.63 s
+[2026-04-30 18:29:26.534] [info] Solved at time: 10.64 s
+[2026-04-30 18:29:26.542] [info] Solved at time: 10.65 s
+[2026-04-30 18:29:26.557] [info] Solved at time: 10.66 s
+[2026-04-30 18:29:26.580] [info] Solved at time: 10.67 s
+[2026-04-30 18:29:26.596] [info] Solved at time: 10.68 s
+[2026-04-30 18:29:26.608] [info] Solved at time: 10.69 s
+[2026-04-30 18:29:26.626] [info] Solved at time: 10.7 s
+[2026-04-30 18:29:26.643] [info] Solved at time: 10.71 s
+[2026-04-30 18:29:26.653] [info] Solved at time: 10.72 s
+[2026-04-30 18:29:26.664] [info] Solved at time: 10.73 s
+[2026-04-30 18:29:26.674] [info] Solved at time: 10.74 s
+[2026-04-30 18:29:26.688] [info] Solved at time: 10.75 s
+[2026-04-30 18:29:26.708] [info] Solved at time: 10.76 s
+[2026-04-30 18:29:26.718] [info] Solved at time: 10.77 s
+[2026-04-30 18:29:26.731] [info] Solved at time: 10.78 s
+[2026-04-30 18:29:26.746] [info] Solved at time: 10.79 s
+[2026-04-30 18:29:26.755] [info] Solved at time: 10.8 s
+[2026-04-30 18:29:26.768] [info] Solved at time: 10.81 s
+[2026-04-30 18:29:26.777] [info] Solved at time: 10.82 s
+[2026-04-30 18:29:26.787] [info] Solved at time: 10.83 s
+[2026-04-30 18:29:26.794] [info] Solved at time: 10.84 s
+[2026-04-30 18:29:26.805] [info] Solved at time: 10.85 s
+[2026-04-30 18:29:26.816] [info] Solved at time: 10.86 s
+[2026-04-30 18:29:26.828] [info] Solved at time: 10.87 s
+[2026-04-30 18:29:26.842] [info] Solved at time: 10.88 s
+[2026-04-30 18:29:26.855] [info] Solved at time: 10.89 s
+[2026-04-30 18:29:26.869] [info] Solved at time: 10.9 s
+[2026-04-30 18:29:26.881] [info] Solved at time: 10.91 s
+[2026-04-30 18:29:26.896] [info] Solved at time: 10.92 s
+[2026-04-30 18:29:26.929] [info] Solved at time: 10.93 s
+[2026-04-30 18:29:26.948] [info] Solved at time: 10.94 s
+[2026-04-30 18:29:26.960] [info] Solved at time: 10.95 s
+[2026-04-30 18:29:26.973] [info] Solved at time: 10.96 s
+[2026-04-30 18:29:26.992] [info] Solved at time: 10.97 s
+[2026-04-30 18:29:27.016] [info] Solved at time: 10.98 s
+[2026-04-30 18:29:27.031] [info] Solved at time: 10.99 s
+[2026-04-30 18:29:27.051] [info] Solved at time: 11.0 s
+[2026-04-30 18:29:27.064] [info] Solved at time: 11.01 s
+[2026-04-30 18:29:27.079] [info] Solved at time: 11.02 s
+[2026-04-30 18:29:27.098] [info] Solved at time: 11.03 s
+[2026-04-30 18:29:27.112] [info] Solved at time: 11.04 s
+[2026-04-30 18:29:27.126] [info] Solved at time: 11.05 s
+[2026-04-30 18:29:27.148] [info] Solved at time: 11.06 s
+[2026-04-30 18:29:27.160] [info] Solved at time: 11.07 s
+[2026-04-30 18:29:27.176] [info] Solved at time: 11.08 s
+[2026-04-30 18:29:27.190] [info] Solved at time: 11.09 s
+[2026-04-30 18:29:27.207] [info] Solved at time: 11.1 s
+[2026-04-30 18:29:27.223] [info] Solved at time: 11.11 s
+[2026-04-30 18:29:27.250] [info] Solved at time: 11.12 s
+[2026-04-30 18:29:27.262] [info] Solved at time: 11.13 s
+[2026-04-30 18:29:27.270] [info] Solved at time: 11.14 s
+[2026-04-30 18:29:27.278] [info] Solved at time: 11.15 s
+[2026-04-30 18:29:27.287] [info] Solved at time: 11.16 s
+[2026-04-30 18:29:27.308] [info] Solved at time: 11.17 s
+[2026-04-30 18:29:27.318] [info] Solved at time: 11.18 s
+[2026-04-30 18:29:27.336] [info] Solved at time: 11.19 s
+[2026-04-30 18:29:27.351] [info] Solved at time: 11.2 s
+[2026-04-30 18:29:27.366] [info] Solved at time: 11.21 s
+[2026-04-30 18:29:27.385] [info] Solved at time: 11.22 s
+[2026-04-30 18:29:27.399] [info] Solved at time: 11.23 s
+[2026-04-30 18:29:27.416] [info] Solved at time: 11.24 s
+[2026-04-30 18:29:27.436] [info] Solved at time: 11.25 s
+[2026-04-30 18:29:27.453] [info] Solved at time: 11.26 s
+[2026-04-30 18:29:27.469] [info] Solved at time: 11.27 s
+[2026-04-30 18:29:27.484] [info] Solved at time: 11.28 s
+[2026-04-30 18:29:27.504] [info] Solved at time: 11.29 s
+[2026-04-30 18:29:27.519] [info] Solved at time: 11.3 s
+[2026-04-30 18:29:27.541] [info] Solved at time: 11.31 s
+[2026-04-30 18:29:27.569] [info] Solved at time: 11.32 s
+[2026-04-30 18:29:27.581] [info] Solved at time: 11.33 s
+[2026-04-30 18:29:27.598] [info] Solved at time: 11.34 s
+[2026-04-30 18:29:27.613] [info] Solved at time: 11.35 s
+[2026-04-30 18:29:27.631] [info] Solved at time: 11.36 s
+[2026-04-30 18:29:27.654] [info] Solved at time: 11.37 s
+[2026-04-30 18:29:27.671] [info] Solved at time: 11.38 s
+[2026-04-30 18:29:27.686] [info] Solved at time: 11.39 s
+[2026-04-30 18:29:27.702] [info] Solved at time: 11.4 s
+[2026-04-30 18:29:27.720] [info] Solved at time: 11.41 s
+[2026-04-30 18:29:27.739] [info] Solved at time: 11.42 s
+[2026-04-30 18:29:27.755] [info] Solved at time: 11.43 s
+[2026-04-30 18:29:27.769] [info] Solved at time: 11.44 s
+[2026-04-30 18:29:27.789] [info] Solved at time: 11.45 s
+[2026-04-30 18:29:27.800] [info] Solved at time: 11.46 s
+[2026-04-30 18:29:27.816] [info] Solved at time: 11.47 s
+[2026-04-30 18:29:27.840] [info] Solved at time: 11.48 s
+[2026-04-30 18:29:27.854] [info] Solved at time: 11.49 s
+[2026-04-30 18:29:27.869] [info] Solved at time: 11.5 s
+[2026-04-30 18:29:27.889] [info] Solved at time: 11.51 s
+[2026-04-30 18:29:27.899] [info] Solved at time: 11.52 s
+[2026-04-30 18:29:27.913] [info] Solved at time: 11.53 s
+[2026-04-30 18:29:27.926] [info] Solved at time: 11.54 s
+[2026-04-30 18:29:27.943] [info] Solved at time: 11.55 s
+[2026-04-30 18:29:27.959] [info] Solved at time: 11.56 s
+[2026-04-30 18:29:27.973] [info] Solved at time: 11.57 s
+[2026-04-30 18:29:27.982] [info] Solved at time: 11.58 s
+[2026-04-30 18:29:27.993] [info] Solved at time: 11.59 s
+[2026-04-30 18:29:28.007] [info] Solved at time: 11.6 s
+[2026-04-30 18:29:28.019] [info] Solved at time: 11.61 s
+[2026-04-30 18:29:28.044] [info] Solved at time: 11.62 s
+[2026-04-30 18:29:28.067] [info] Solved at time: 11.63 s
+[2026-04-30 18:29:28.084] [info] Solved at time: 11.64 s
+[2026-04-30 18:29:28.099] [info] Solved at time: 11.65 s
+[2026-04-30 18:29:28.117] [info] Solved at time: 11.66 s
+[2026-04-30 18:29:28.147] [info] Solved at time: 11.67 s
+[2026-04-30 18:29:28.161] [info] Solved at time: 11.68 s
+[2026-04-30 18:29:28.187] [info] Solved at time: 11.69 s
+[2026-04-30 18:29:28.201] [info] Solved at time: 11.7 s
+[2026-04-30 18:29:28.214] [info] Solved at time: 11.71 s
+[2026-04-30 18:29:28.227] [info] Solved at time: 11.72 s
+[2026-04-30 18:29:28.258] [info] Solved at time: 11.73 s
+[2026-04-30 18:29:28.277] [info] Solved at time: 11.74 s
+[2026-04-30 18:29:28.294] [info] Solved at time: 11.75 s
+[2026-04-30 18:29:28.318] [info] Solved at time: 11.76 s
+[2026-04-30 18:29:28.336] [info] Solved at time: 11.77 s
+[2026-04-30 18:29:28.347] [info] Solved at time: 11.78 s
+[2026-04-30 18:29:28.359] [info] Solved at time: 11.79 s
+[2026-04-30 18:29:28.375] [info] Solved at time: 11.8 s
+[2026-04-30 18:29:28.391] [info] Solved at time: 11.81 s
+[2026-04-30 18:29:28.412] [info] Solved at time: 11.82 s
+[2026-04-30 18:29:28.430] [info] Solved at time: 11.83 s
+[2026-04-30 18:29:28.446] [info] Solved at time: 11.84 s
+[2026-04-30 18:29:28.457] [info] Solved at time: 11.85 s
+[2026-04-30 18:29:28.468] [info] Solved at time: 11.86 s
+[2026-04-30 18:29:28.477] [info] Solved at time: 11.87 s
+[2026-04-30 18:29:28.494] [info] Solved at time: 11.88 s
+[2026-04-30 18:29:28.503] [info] Solved at time: 11.89 s
+[2026-04-30 18:29:28.511] [info] Solved at time: 11.9 s
+[2026-04-30 18:29:28.520] [info] Solved at time: 11.91 s
+[2026-04-30 18:29:28.530] [info] Solved at time: 11.92 s
+[2026-04-30 18:29:28.544] [info] Solved at time: 11.93 s
+[2026-04-30 18:29:28.558] [info] Solved at time: 11.94 s
+[2026-04-30 18:29:28.576] [info] Solved at time: 11.95 s
+[2026-04-30 18:29:28.592] [info] Solved at time: 11.96 s
+[2026-04-30 18:29:28.603] [info] Solved at time: 11.97 s
+[2026-04-30 18:29:28.621] [info] Solved at time: 11.98 s
+[2026-04-30 18:29:28.638] [info] Solved at time: 11.99 s
+[2026-04-30 18:29:28.648] [info] Solved at time: 12.0 s
+[2026-04-30 18:29:28.668] [info] Solved at time: 12.01 s
+[2026-04-30 18:29:28.679] [info] Solved at time: 12.02 s
+[2026-04-30 18:29:28.697] [info] Solved at time: 12.03 s
+[2026-04-30 18:29:28.714] [info] Solved at time: 12.04 s
+[2026-04-30 18:29:28.732] [info] Solved at time: 12.05 s
+[2026-04-30 18:29:28.770] [info] Solved at time: 12.06 s
+[2026-04-30 18:29:28.783] [info] Solved at time: 12.07 s
+[2026-04-30 18:29:28.798] [info] Solved at time: 12.08 s
+[2026-04-30 18:29:28.817] [info] Solved at time: 12.09 s
+[2026-04-30 18:29:28.850] [info] Solved at time: 12.1 s
+[2026-04-30 18:29:28.861] [info] Solved at time: 12.11 s
+[2026-04-30 18:29:28.891] [info] Solved at time: 12.12 s
+[2026-04-30 18:29:28.911] [info] Solved at time: 12.13 s
+[2026-04-30 18:29:28.927] [info] Solved at time: 12.14 s
+[2026-04-30 18:29:28.943] [info] Solved at time: 12.15 s
+[2026-04-30 18:29:28.951] [info] Solved at time: 12.16 s
+[2026-04-30 18:29:28.963] [info] Solved at time: 12.17 s
+[2026-04-30 18:29:28.975] [info] Solved at time: 12.18 s
+[2026-04-30 18:29:28.989] [info] Solved at time: 12.19 s
+[2026-04-30 18:29:29.000] [info] Solved at time: 12.2 s
+[2026-04-30 18:29:29.014] [info] Solved at time: 12.21 s
+[2026-04-30 18:29:29.027] [info] Solved at time: 12.22 s
+[2026-04-30 18:29:29.038] [info] Solved at time: 12.23 s
+[2026-04-30 18:29:29.049] [info] Solved at time: 12.24 s
+[2026-04-30 18:29:29.061] [info] Solved at time: 12.25 s
+[2026-04-30 18:29:29.077] [info] Solved at time: 12.26 s
+[2026-04-30 18:29:29.093] [info] Solved at time: 12.27 s
+[2026-04-30 18:29:29.100] [info] Solved at time: 12.28 s
+[2026-04-30 18:29:29.116] [info] Solved at time: 12.29 s
+[2026-04-30 18:29:29.138] [info] Solved at time: 12.3 s
+[2026-04-30 18:29:29.153] [info] Solved at time: 12.31 s
+[2026-04-30 18:29:29.166] [info] Solved at time: 12.32 s
+[2026-04-30 18:29:29.183] [info] Solved at time: 12.33 s
+[2026-04-30 18:29:29.191] [info] Solved at time: 12.34 s
+[2026-04-30 18:29:29.205] [info] Solved at time: 12.35 s
+[2026-04-30 18:29:29.221] [info] Solved at time: 12.36 s
+[2026-04-30 18:29:29.243] [info] Solved at time: 12.37 s
+[2026-04-30 18:29:29.263] [info] Solved at time: 12.38 s
+[2026-04-30 18:29:29.289] [info] Solved at time: 12.39 s
+[2026-04-30 18:29:29.302] [info] Solved at time: 12.4 s
+[2026-04-30 18:29:29.314] [info] Solved at time: 12.41 s
+[2026-04-30 18:29:29.325] [info] Solved at time: 12.42 s
+[2026-04-30 18:29:29.344] [info] Solved at time: 12.43 s
+[2026-04-30 18:29:29.354] [info] Solved at time: 12.44 s
+[2026-04-30 18:29:29.372] [info] Solved at time: 12.45 s
+[2026-04-30 18:29:29.389] [info] Solved at time: 12.46 s
+[2026-04-30 18:29:29.404] [info] Solved at time: 12.47 s
+[2026-04-30 18:29:29.426] [info] Solved at time: 12.48 s
+[2026-04-30 18:29:29.450] [info] Solved at time: 12.49 s
+[2026-04-30 18:29:29.463] [info] Solved at time: 12.5 s
+[2026-04-30 18:29:29.471] [info] Solved at time: 12.51 s
+[2026-04-30 18:29:29.482] [info] Solved at time: 12.52 s
+[2026-04-30 18:29:29.492] [info] Solved at time: 12.53 s
+[2026-04-30 18:29:29.500] [info] Solved at time: 12.54 s
+[2026-04-30 18:29:29.509] [info] Solved at time: 12.55 s
+[2026-04-30 18:29:29.524] [info] Solved at time: 12.56 s
+[2026-04-30 18:29:29.538] [info] Solved at time: 12.57 s
+[2026-04-30 18:29:29.550] [info] Solved at time: 12.58 s
+[2026-04-30 18:29:29.564] [info] Solved at time: 12.59 s
+[2026-04-30 18:29:29.578] [info] Solved at time: 12.6 s
+[2026-04-30 18:29:29.604] [info] Solved at time: 12.61 s
+[2026-04-30 18:29:29.625] [info] Solved at time: 12.62 s
+[2026-04-30 18:29:29.645] [info] Solved at time: 12.63 s
+[2026-04-30 18:29:29.659] [info] Solved at time: 12.64 s
+[2026-04-30 18:29:29.675] [info] Solved at time: 12.65 s
+[2026-04-30 18:29:29.692] [info] Solved at time: 12.66 s
+[2026-04-30 18:29:29.707] [info] Solved at time: 12.67 s
+[2026-04-30 18:29:29.719] [info] Solved at time: 12.68 s
+[2026-04-30 18:29:29.735] [info] Solved at time: 12.69 s
+[2026-04-30 18:29:29.747] [info] Solved at time: 12.7 s
+[2026-04-30 18:29:29.761] [info] Solved at time: 12.71 s
+[2026-04-30 18:29:29.772] [info] Solved at time: 12.72 s
+[2026-04-30 18:29:29.784] [info] Solved at time: 12.73 s
+[2026-04-30 18:29:29.796] [info] Solved at time: 12.74 s
+[2026-04-30 18:29:29.825] [info] Solved at time: 12.75 s
+[2026-04-30 18:29:29.846] [info] Solved at time: 12.76 s
+[2026-04-30 18:29:29.870] [info] Solved at time: 12.77 s
+[2026-04-30 18:29:29.889] [info] Solved at time: 12.78 s
+[2026-04-30 18:29:29.903] [info] Solved at time: 12.79 s
+[2026-04-30 18:29:29.920] [info] Solved at time: 12.8 s
+[2026-04-30 18:29:29.940] [info] Solved at time: 12.81 s
+[2026-04-30 18:29:29.969] [info] Solved at time: 12.82 s
+[2026-04-30 18:29:29.990] [info] Solved at time: 12.83 s
+[2026-04-30 18:29:29.999] [info] Solved at time: 12.84 s
+[2026-04-30 18:29:30.013] [info] Solved at time: 12.85 s
+[2026-04-30 18:29:30.028] [info] Solved at time: 12.86 s
+[2026-04-30 18:29:30.043] [info] Solved at time: 12.87 s
+[2026-04-30 18:29:30.063] [info] Solved at time: 12.88 s
+[2026-04-30 18:29:30.076] [info] Solved at time: 12.89 s
+[2026-04-30 18:29:30.086] [info] Solved at time: 12.9 s
+[2026-04-30 18:29:30.095] [info] Solved at time: 12.91 s
+[2026-04-30 18:29:30.106] [info] Solved at time: 12.92 s
+[2026-04-30 18:29:30.120] [info] Solved at time: 12.93 s
+[2026-04-30 18:29:30.134] [info] Solved at time: 12.94 s
+[2026-04-30 18:29:30.145] [info] Solved at time: 12.95 s
+[2026-04-30 18:29:30.156] [info] Solved at time: 12.96 s
+[2026-04-30 18:29:30.170] [info] Solved at time: 12.97 s
+[2026-04-30 18:29:30.186] [info] Solved at time: 12.98 s
+[2026-04-30 18:29:30.199] [info] Solved at time: 12.99 s
+[2026-04-30 18:29:30.212] [info] Solved at time: 13.0 s
+[2026-04-30 18:29:30.231] [info] Solved at time: 13.01 s
+[2026-04-30 18:29:30.247] [info] Solved at time: 13.02 s
+[2026-04-30 18:29:30.261] [info] Solved at time: 13.03 s
+[2026-04-30 18:29:30.280] [info] Solved at time: 13.04 s
+[2026-04-30 18:29:30.298] [info] Solved at time: 13.05 s
+[2026-04-30 18:29:30.308] [info] Solved at time: 13.06 s
+[2026-04-30 18:29:30.316] [info] Solved at time: 13.07 s
+[2026-04-30 18:29:30.327] [info] Solved at time: 13.08 s
+[2026-04-30 18:29:30.347] [info] Solved at time: 13.09 s
+[2026-04-30 18:29:30.363] [info] Solved at time: 13.1 s
+[2026-04-30 18:29:30.381] [info] Solved at time: 13.11 s
+[2026-04-30 18:29:30.406] [info] Solved at time: 13.12 s
+[2026-04-30 18:29:30.427] [info] Solved at time: 13.13 s
+[2026-04-30 18:29:30.448] [info] Solved at time: 13.14 s
+[2026-04-30 18:29:30.465] [info] Solved at time: 13.15 s
+[2026-04-30 18:29:30.479] [info] Solved at time: 13.16 s
+[2026-04-30 18:29:30.491] [info] Solved at time: 13.17 s
+[2026-04-30 18:29:30.511] [info] Solved at time: 13.18 s
+[2026-04-30 18:29:30.529] [info] Solved at time: 13.19 s
+[2026-04-30 18:29:30.554] [info] Solved at time: 13.2 s
+[2026-04-30 18:29:30.572] [info] Solved at time: 13.21 s
+[2026-04-30 18:29:30.590] [info] Solved at time: 13.22 s
+[2026-04-30 18:29:30.611] [info] Solved at time: 13.23 s
+[2026-04-30 18:29:30.624] [info] Solved at time: 13.24 s
+[2026-04-30 18:29:30.643] [info] Solved at time: 13.25 s
+[2026-04-30 18:29:30.659] [info] Solved at time: 13.26 s
+[2026-04-30 18:29:30.672] [info] Solved at time: 13.27 s
+[2026-04-30 18:29:30.684] [info] Solved at time: 13.28 s
+[2026-04-30 18:29:30.707] [info] Solved at time: 13.29 s
+[2026-04-30 18:29:30.718] [info] Solved at time: 13.3 s
+[2026-04-30 18:29:30.727] [info] Solved at time: 13.31 s
+[2026-04-30 18:29:30.740] [info] Solved at time: 13.32 s
+[2026-04-30 18:29:30.752] [info] Solved at time: 13.33 s
+[2026-04-30 18:29:30.763] [info] Solved at time: 13.34 s
+[2026-04-30 18:29:30.772] [info] Solved at time: 13.35 s
+[2026-04-30 18:29:30.784] [info] Solved at time: 13.36 s
+[2026-04-30 18:29:30.795] [info] Solved at time: 13.37 s
+[2026-04-30 18:29:30.812] [info] Solved at time: 13.38 s
+[2026-04-30 18:29:30.826] [info] Solved at time: 13.39 s
+[2026-04-30 18:29:30.891] [info] Solved at time: 13.4 s
+[2026-04-30 18:29:30.907] [info] Solved at time: 13.41 s
+[2026-04-30 18:29:30.921] [info] Solved at time: 13.42 s
+[2026-04-30 18:29:30.944] [info] Solved at time: 13.43 s
+[2026-04-30 18:29:30.986] [info] Solved at time: 13.44 s
+[2026-04-30 18:29:31.001] [info] Solved at time: 13.45 s
+[2026-04-30 18:29:31.019] [info] Solved at time: 13.46 s
+[2026-04-30 18:29:31.042] [info] Solved at time: 13.47 s
+[2026-04-30 18:29:31.062] [info] Solved at time: 13.48 s
+[2026-04-30 18:29:31.075] [info] Solved at time: 13.49 s
+[2026-04-30 18:29:31.090] [info] Solved at time: 13.5 s
+[2026-04-30 18:29:31.108] [info] Solved at time: 13.51 s
+[2026-04-30 18:29:31.131] [info] Solved at time: 13.52 s
+[2026-04-30 18:29:31.159] [info] Solved at time: 13.53 s
+[2026-04-30 18:29:31.168] [info] Solved at time: 13.54 s
+[2026-04-30 18:29:31.184] [info] Solved at time: 13.55 s
+[2026-04-30 18:29:31.206] [info] Solved at time: 13.56 s
+[2026-04-30 18:29:31.225] [info] Solved at time: 13.57 s
+[2026-04-30 18:29:31.248] [info] Solved at time: 13.58 s
+[2026-04-30 18:29:31.273] [info] Solved at time: 13.59 s
+[2026-04-30 18:29:31.285] [info] Solved at time: 13.6 s
+[2026-04-30 18:29:31.306] [info] Solved at time: 13.61 s
+[2026-04-30 18:29:31.324] [info] Solved at time: 13.62 s
+[2026-04-30 18:29:31.369] [info] Solved at time: 13.63 s
+[2026-04-30 18:29:31.387] [info] Solved at time: 13.64 s
+[2026-04-30 18:29:31.404] [info] Solved at time: 13.65 s
+[2026-04-30 18:29:31.430] [info] Solved at time: 13.66 s
+[2026-04-30 18:29:31.457] [info] Solved at time: 13.67 s
+[2026-04-30 18:29:31.480] [info] Solved at time: 13.68 s
+[2026-04-30 18:29:31.495] [info] Solved at time: 13.69 s
+[2026-04-30 18:29:31.515] [info] Solved at time: 13.7 s
+[2026-04-30 18:29:31.541] [info] Solved at time: 13.71 s
+[2026-04-30 18:29:31.556] [info] Solved at time: 13.72 s
+[2026-04-30 18:29:31.571] [info] Solved at time: 13.73 s
+[2026-04-30 18:29:31.584] [info] Solved at time: 13.74 s
+[2026-04-30 18:29:31.595] [info] Solved at time: 13.75 s
+[2026-04-30 18:29:31.612] [info] Solved at time: 13.76 s
+[2026-04-30 18:29:31.630] [info] Solved at time: 13.77 s
+[2026-04-30 18:29:31.648] [info] Solved at time: 13.78 s
+[2026-04-30 18:29:31.663] [info] Solved at time: 13.79 s
+[2026-04-30 18:29:31.677] [info] Solved at time: 13.8 s
+[2026-04-30 18:29:31.693] [info] Solved at time: 13.81 s
+[2026-04-30 18:29:31.707] [info] Solved at time: 13.82 s
+[2026-04-30 18:29:31.721] [info] Solved at time: 13.83 s
+[2026-04-30 18:29:31.735] [info] Solved at time: 13.84 s
+[2026-04-30 18:29:31.751] [info] Solved at time: 13.85 s
+[2026-04-30 18:29:31.766] [info] Solved at time: 13.86 s
+[2026-04-30 18:29:31.779] [info] Solved at time: 13.87 s
+[2026-04-30 18:29:31.786] [info] Solved at time: 13.88 s
+[2026-04-30 18:29:31.798] [info] Solved at time: 13.89 s
+[2026-04-30 18:29:31.809] [info] Solved at time: 13.9 s
+[2026-04-30 18:29:31.828] [info] Solved at time: 13.91 s
+[2026-04-30 18:29:31.851] [info] Solved at time: 13.92 s
+[2026-04-30 18:29:31.867] [info] Solved at time: 13.93 s
+[2026-04-30 18:29:31.888] [info] Solved at time: 13.94 s
+[2026-04-30 18:29:31.904] [info] Solved at time: 13.95 s
+[2026-04-30 18:29:31.922] [info] Solved at time: 13.96 s
+[2026-04-30 18:29:31.952] [info] Solved at time: 13.97 s
+[2026-04-30 18:29:31.966] [info] Solved at time: 13.98 s
+[2026-04-30 18:29:31.982] [info] Solved at time: 13.99 s
+[2026-04-30 18:29:32.001] [info] Solved at time: 14.0 s
+[2026-04-30 18:29:32.023] [info] Solved at time: 14.01 s
+[2026-04-30 18:29:32.046] [info] Solved at time: 14.02 s
+[2026-04-30 18:29:32.064] [info] Solved at time: 14.03 s
+[2026-04-30 18:29:32.084] [info] Solved at time: 14.04 s
+[2026-04-30 18:29:32.117] [info] Solved at time: 14.05 s
+[2026-04-30 18:29:32.137] [info] Solved at time: 14.06 s
+[2026-04-30 18:29:32.148] [info] Solved at time: 14.07 s
+[2026-04-30 18:29:32.162] [info] Solved at time: 14.08 s
+[2026-04-30 18:29:32.173] [info] Solved at time: 14.09 s
+[2026-04-30 18:29:32.192] [info] Solved at time: 14.1 s
+[2026-04-30 18:29:32.205] [info] Solved at time: 14.11 s
+[2026-04-30 18:29:32.222] [info] Solved at time: 14.12 s
+[2026-04-30 18:29:32.238] [info] Solved at time: 14.13 s
+[2026-04-30 18:29:32.254] [info] Solved at time: 14.14 s
+[2026-04-30 18:29:32.270] [info] Solved at time: 14.15 s
+[2026-04-30 18:29:32.283] [info] Solved at time: 14.16 s
+[2026-04-30 18:29:32.302] [info] Solved at time: 14.17 s
+[2026-04-30 18:29:32.319] [info] Solved at time: 14.18 s
+[2026-04-30 18:29:32.336] [info] Solved at time: 14.19 s
+[2026-04-30 18:29:32.350] [info] Solved at time: 14.2 s
+[2026-04-30 18:29:32.363] [info] Solved at time: 14.21 s
+[2026-04-30 18:29:32.376] [info] Solved at time: 14.22 s
+[2026-04-30 18:29:32.389] [info] Solved at time: 14.23 s
+[2026-04-30 18:29:32.400] [info] Solved at time: 14.24 s
+[2026-04-30 18:29:32.412] [info] Solved at time: 14.25 s
+[2026-04-30 18:29:32.428] [info] Solved at time: 14.26 s
+[2026-04-30 18:29:32.444] [info] Solved at time: 14.27 s
+[2026-04-30 18:29:32.464] [info] Solved at time: 14.28 s
+[2026-04-30 18:29:32.479] [info] Solved at time: 14.29 s
+[2026-04-30 18:29:32.495] [info] Solved at time: 14.3 s
+[2026-04-30 18:29:32.511] [info] Solved at time: 14.31 s
+[2026-04-30 18:29:32.530] [info] Solved at time: 14.32 s
+[2026-04-30 18:29:32.549] [info] Solved at time: 14.33 s
+[2026-04-30 18:29:32.563] [info] Solved at time: 14.34 s
+[2026-04-30 18:29:32.581] [info] Solved at time: 14.35 s
+[2026-04-30 18:29:32.604] [info] Solved at time: 14.36 s
+[2026-04-30 18:29:32.619] [info] Solved at time: 14.37 s
+[2026-04-30 18:29:32.630] [info] Solved at time: 14.38 s
+[2026-04-30 18:29:32.642] [info] Solved at time: 14.39 s
+[2026-04-30 18:29:32.649] [info] Solved at time: 14.4 s
+[2026-04-30 18:29:32.664] [info] Solved at time: 14.41 s
+[2026-04-30 18:29:32.676] [info] Solved at time: 14.42 s
+[2026-04-30 18:29:32.687] [info] Solved at time: 14.43 s
+[2026-04-30 18:29:32.701] [info] Solved at time: 14.44 s
+[2026-04-30 18:29:32.711] [info] Solved at time: 14.45 s
+[2026-04-30 18:29:32.725] [info] Solved at time: 14.46 s
+[2026-04-30 18:29:32.738] [info] Solved at time: 14.47 s
+[2026-04-30 18:29:32.751] [info] Solved at time: 14.48 s
+[2026-04-30 18:29:32.762] [info] Solved at time: 14.49 s
+[2026-04-30 18:29:32.776] [info] Solved at time: 14.5 s
+[2026-04-30 18:29:32.794] [info] Solved at time: 14.51 s
+[2026-04-30 18:29:32.811] [info] Solved at time: 14.52 s
+[2026-04-30 18:29:32.825] [info] Solved at time: 14.53 s
+[2026-04-30 18:29:32.845] [info] Solved at time: 14.54 s
+[2026-04-30 18:29:32.858] [info] Solved at time: 14.55 s
+[2026-04-30 18:29:32.875] [info] Solved at time: 14.56 s
+[2026-04-30 18:29:32.888] [info] Solved at time: 14.57 s
+[2026-04-30 18:29:32.905] [info] Solved at time: 14.58 s
+[2026-04-30 18:29:32.922] [info] Solved at time: 14.59 s
+[2026-04-30 18:29:32.942] [info] Solved at time: 14.6 s
+[2026-04-30 18:29:32.960] [info] Solved at time: 14.61 s
+[2026-04-30 18:29:32.975] [info] Solved at time: 14.62 s
+[2026-04-30 18:29:32.997] [info] Solved at time: 14.63 s
+[2026-04-30 18:29:33.016] [info] Solved at time: 14.64 s
+[2026-04-30 18:29:33.047] [info] Solved at time: 14.65 s
+[2026-04-30 18:29:33.062] [info] Solved at time: 14.66 s
+[2026-04-30 18:29:33.078] [info] Solved at time: 14.67 s
+[2026-04-30 18:29:33.095] [info] Solved at time: 14.68 s
+[2026-04-30 18:29:33.111] [info] Solved at time: 14.69 s
+[2026-04-30 18:29:33.130] [info] Solved at time: 14.7 s
+[2026-04-30 18:29:33.150] [info] Solved at time: 14.71 s
+[2026-04-30 18:29:33.167] [info] Solved at time: 14.72 s
+[2026-04-30 18:29:33.180] [info] Solved at time: 14.73 s
+[2026-04-30 18:29:33.197] [info] Solved at time: 14.74 s
+[2026-04-30 18:29:33.216] [info] Solved at time: 14.75 s
+[2026-04-30 18:29:33.226] [info] Solved at time: 14.76 s
+[2026-04-30 18:29:33.284] [info] Solved at time: 14.77 s
+[2026-04-30 18:29:33.304] [info] Solved at time: 14.78 s
+[2026-04-30 18:29:33.314] [info] Solved at time: 14.79 s
+[2026-04-30 18:29:33.388] [info] Solved at time: 14.8 s
+[2026-04-30 18:29:33.397] [info] Solved at time: 14.81 s
+[2026-04-30 18:29:33.408] [info] Solved at time: 14.82 s
+[2026-04-30 18:29:33.418] [info] Solved at time: 14.83 s
+[2026-04-30 18:29:33.432] [info] Solved at time: 14.84 s
+[2026-04-30 18:29:33.443] [info] Solved at time: 14.85 s
+[2026-04-30 18:29:33.458] [info] Solved at time: 14.86 s
+[2026-04-30 18:29:33.485] [info] Solved at time: 14.87 s
+[2026-04-30 18:29:33.501] [info] Solved at time: 14.88 s
+[2026-04-30 18:29:33.512] [info] Solved at time: 14.89 s
+[2026-04-30 18:29:33.525] [info] Solved at time: 14.9 s
+[2026-04-30 18:29:33.545] [info] Solved at time: 14.91 s
+[2026-04-30 18:29:33.556] [info] Solved at time: 14.92 s
+[2026-04-30 18:29:33.568] [info] Solved at time: 14.93 s
+[2026-04-30 18:29:33.585] [info] Solved at time: 14.94 s
+[2026-04-30 18:29:33.597] [info] Solved at time: 14.95 s
+[2026-04-30 18:29:33.617] [info] Solved at time: 14.96 s
+[2026-04-30 18:29:33.637] [info] Solved at time: 14.97 s
+[2026-04-30 18:29:33.657] [info] Solved at time: 14.98 s
+[2026-04-30 18:29:33.677] [info] Solved at time: 14.99 s
+[2026-04-30 18:29:33.687] [info] Solved at time: 15.0 s
+[2026-04-30 18:29:33.701] [info] Solved at time: 15.01 s
+[2026-04-30 18:29:33.718] [info] Solved at time: 15.02 s
+[2026-04-30 18:29:33.732] [info] Solved at time: 15.03 s
+[2026-04-30 18:29:33.749] [info] Solved at time: 15.04 s
+[2026-04-30 18:29:33.760] [info] Solved at time: 15.05 s
+[2026-04-30 18:29:33.773] [info] Solved at time: 15.06 s
+[2026-04-30 18:29:33.785] [info] Solved at time: 15.07 s
+[2026-04-30 18:29:33.797] [info] Solved at time: 15.08 s
+[2026-04-30 18:29:33.813] [info] Solved at time: 15.09 s
+[2026-04-30 18:29:33.831] [info] Solved at time: 15.1 s
+[2026-04-30 18:29:33.849] [info] Solved at time: 15.11 s
+[2026-04-30 18:29:33.862] [info] Solved at time: 15.12 s
+[2026-04-30 18:29:33.887] [info] Solved at time: 15.13 s
+[2026-04-30 18:29:33.902] [info] Solved at time: 15.14 s
+[2026-04-30 18:29:33.914] [info] Solved at time: 15.15 s
+[2026-04-30 18:29:33.926] [info] Solved at time: 15.16 s
+[2026-04-30 18:29:33.941] [info] Solved at time: 15.17 s
+[2026-04-30 18:29:33.954] [info] Solved at time: 15.18 s
+[2026-04-30 18:29:33.963] [info] Solved at time: 15.19 s
+[2026-04-30 18:29:33.976] [info] Solved at time: 15.2 s
+[2026-04-30 18:29:33.988] [info] Solved at time: 15.21 s
+[2026-04-30 18:29:33.997] [info] Solved at time: 15.22 s
+[2026-04-30 18:29:34.011] [info] Solved at time: 15.23 s
+[2026-04-30 18:29:34.023] [info] Solved at time: 15.24 s
+[2026-04-30 18:29:34.043] [info] Solved at time: 15.25 s
+[2026-04-30 18:29:34.056] [info] Solved at time: 15.26 s
+[2026-04-30 18:29:34.072] [info] Solved at time: 15.27 s
+[2026-04-30 18:29:34.091] [info] Solved at time: 15.28 s
+[2026-04-30 18:29:34.102] [info] Solved at time: 15.29 s
+[2026-04-30 18:29:34.110] [info] Solved at time: 15.3 s
+[2026-04-30 18:29:34.122] [info] Solved at time: 15.31 s
+[2026-04-30 18:29:34.136] [info] Solved at time: 15.32 s
+[2026-04-30 18:29:34.153] [info] Solved at time: 15.33 s
+[2026-04-30 18:29:34.163] [info] Solved at time: 15.34 s
+[2026-04-30 18:29:34.180] [info] Solved at time: 15.35 s
+[2026-04-30 18:29:34.194] [info] Solved at time: 15.36 s
+[2026-04-30 18:29:34.208] [info] Solved at time: 15.37 s
+[2026-04-30 18:29:34.223] [info] Solved at time: 15.38 s
+[2026-04-30 18:29:34.245] [info] Solved at time: 15.39 s
+[2026-04-30 18:29:34.258] [info] Solved at time: 15.4 s
+[2026-04-30 18:29:34.272] [info] Solved at time: 15.41 s
+[2026-04-30 18:29:34.288] [info] Solved at time: 15.42 s
+[2026-04-30 18:29:34.303] [info] Solved at time: 15.43 s
+[2026-04-30 18:29:34.319] [info] Solved at time: 15.44 s
+[2026-04-30 18:29:34.333] [info] Solved at time: 15.45 s
+[2026-04-30 18:29:34.355] [info] Solved at time: 15.46 s
+[2026-04-30 18:29:34.378] [info] Solved at time: 15.47 s
+[2026-04-30 18:29:34.393] [info] Solved at time: 15.48 s
+[2026-04-30 18:29:34.409] [info] Solved at time: 15.49 s
+[2026-04-30 18:29:34.425] [info] Solved at time: 15.5 s
+[2026-04-30 18:29:34.440] [info] Solved at time: 15.51 s
+[2026-04-30 18:29:34.453] [info] Solved at time: 15.52 s
+[2026-04-30 18:29:34.463] [info] Solved at time: 15.53 s
+[2026-04-30 18:29:34.477] [info] Solved at time: 15.54 s
+[2026-04-30 18:29:34.495] [info] Solved at time: 15.55 s
+[2026-04-30 18:29:34.505] [info] Solved at time: 15.56 s
+[2026-04-30 18:29:34.520] [info] Solved at time: 15.57 s
+[2026-04-30 18:29:34.538] [info] Solved at time: 15.58 s
+[2026-04-30 18:29:34.557] [info] Solved at time: 15.59 s
+[2026-04-30 18:29:34.572] [info] Solved at time: 15.6 s
+[2026-04-30 18:29:34.588] [info] Solved at time: 15.61 s
+[2026-04-30 18:29:34.602] [info] Solved at time: 15.62 s
+[2026-04-30 18:29:34.612] [info] Solved at time: 15.63 s
+[2026-04-30 18:29:34.624] [info] Solved at time: 15.64 s
+[2026-04-30 18:29:34.647] [info] Solved at time: 15.65 s
+[2026-04-30 18:29:34.662] [info] Solved at time: 15.66 s
+[2026-04-30 18:29:34.680] [info] Solved at time: 15.67 s
+[2026-04-30 18:29:34.692] [info] Solved at time: 15.68 s
+[2026-04-30 18:29:34.706] [info] Solved at time: 15.69 s
+[2026-04-30 18:29:34.732] [info] Solved at time: 15.7 s
+[2026-04-30 18:29:34.752] [info] Solved at time: 15.71 s
+[2026-04-30 18:29:34.771] [info] Solved at time: 15.72 s
+[2026-04-30 18:29:34.787] [info] Solved at time: 15.73 s
+[2026-04-30 18:29:34.801] [info] Solved at time: 15.74 s
+[2026-04-30 18:29:34.809] [info] Solved at time: 15.75 s
+[2026-04-30 18:29:34.827] [info] Solved at time: 15.76 s
+[2026-04-30 18:29:34.848] [info] Solved at time: 15.77 s
+[2026-04-30 18:29:34.865] [info] Solved at time: 15.78 s
+[2026-04-30 18:29:34.882] [info] Solved at time: 15.79 s
+[2026-04-30 18:29:34.908] [info] Solved at time: 15.8 s
+[2026-04-30 18:29:34.922] [info] Solved at time: 15.81 s
+[2026-04-30 18:29:34.941] [info] Solved at time: 15.82 s
+[2026-04-30 18:29:34.959] [info] Solved at time: 15.83 s
+[2026-04-30 18:29:34.975] [info] Solved at time: 15.84 s
+[2026-04-30 18:29:34.985] [info] Solved at time: 15.85 s
+[2026-04-30 18:29:35.000] [info] Solved at time: 15.86 s
+[2026-04-30 18:29:35.013] [info] Solved at time: 15.87 s
+[2026-04-30 18:29:35.025] [info] Solved at time: 15.88 s
+[2026-04-30 18:29:35.039] [info] Solved at time: 15.89 s
+[2026-04-30 18:29:35.064] [info] Solved at time: 15.9 s
+[2026-04-30 18:29:35.083] [info] Solved at time: 15.91 s
+[2026-04-30 18:29:35.100] [info] Solved at time: 15.92 s
+[2026-04-30 18:29:35.119] [info] Solved at time: 15.93 s
+[2026-04-30 18:29:35.135] [info] Solved at time: 15.94 s
+[2026-04-30 18:29:35.158] [info] Solved at time: 15.95 s
+[2026-04-30 18:29:35.174] [info] Solved at time: 15.96 s
+[2026-04-30 18:29:35.190] [info] Solved at time: 15.97 s
+[2026-04-30 18:29:35.208] [info] Solved at time: 15.98 s
+[2026-04-30 18:29:35.220] [info] Solved at time: 15.99 s
+[2026-04-30 18:29:35.236] [info] Solved at time: 16.0 s
+[2026-04-30 18:29:35.273] [info] Solved at time: 16.01 s
+[2026-04-30 18:29:35.291] [info] Solved at time: 16.02 s
+[2026-04-30 18:29:35.307] [info] Solved at time: 16.03 s
+[2026-04-30 18:29:35.321] [info] Solved at time: 16.04 s
+[2026-04-30 18:29:35.358] [info] Solved at time: 16.05 s
+[2026-04-30 18:29:35.373] [info] Solved at time: 16.06 s
+[2026-04-30 18:29:35.386] [info] Solved at time: 16.07 s
+[2026-04-30 18:29:35.398] [info] Solved at time: 16.08 s
+[2026-04-30 18:29:35.413] [info] Solved at time: 16.09 s
+[2026-04-30 18:29:35.426] [info] Solved at time: 16.1 s
+[2026-04-30 18:29:35.445] [info] Solved at time: 16.11 s
+[2026-04-30 18:29:35.462] [info] Solved at time: 16.12 s
+[2026-04-30 18:29:35.481] [info] Solved at time: 16.13 s
+[2026-04-30 18:29:35.499] [info] Solved at time: 16.14 s
+[2026-04-30 18:29:35.515] [info] Solved at time: 16.15 s
+[2026-04-30 18:29:35.525] [info] Solved at time: 16.16 s
+[2026-04-30 18:29:35.540] [info] Solved at time: 16.17 s
+[2026-04-30 18:29:35.554] [info] Solved at time: 16.18 s
+[2026-04-30 18:29:35.567] [info] Solved at time: 16.19 s
+[2026-04-30 18:29:35.580] [info] Solved at time: 16.2 s
+[2026-04-30 18:29:35.596] [info] Solved at time: 16.21 s
+[2026-04-30 18:29:35.607] [info] Solved at time: 16.22 s
+[2026-04-30 18:29:35.620] [info] Solved at time: 16.23 s
+[2026-04-30 18:29:35.628] [info] Solved at time: 16.24 s
+[2026-04-30 18:29:35.641] [info] Solved at time: 16.25 s
+[2026-04-30 18:29:35.652] [info] Solved at time: 16.26 s
+[2026-04-30 18:29:35.669] [info] Solved at time: 16.27 s
+[2026-04-30 18:29:35.679] [info] Solved at time: 16.28 s
+[2026-04-30 18:29:35.686] [info] Solved at time: 16.29 s
+[2026-04-30 18:29:35.694] [info] Solved at time: 16.3 s
+[2026-04-30 18:29:35.703] [info] Solved at time: 16.31 s
+[2026-04-30 18:29:35.716] [info] Solved at time: 16.32 s
+[2026-04-30 18:29:35.726] [info] Solved at time: 16.33 s
+[2026-04-30 18:29:35.749] [info] Solved at time: 16.34 s
+[2026-04-30 18:29:35.761] [info] Solved at time: 16.35 s
+[2026-04-30 18:29:35.772] [info] Solved at time: 16.36 s
+[2026-04-30 18:29:35.788] [info] Solved at time: 16.37 s
+[2026-04-30 18:29:35.801] [info] Solved at time: 16.38 s
+[2026-04-30 18:29:35.819] [info] Solved at time: 16.39 s
+[2026-04-30 18:29:35.829] [info] Solved at time: 16.4 s
+[2026-04-30 18:29:35.844] [info] Solved at time: 16.41 s
+[2026-04-30 18:29:35.857] [info] Solved at time: 16.42 s
+[2026-04-30 18:29:35.870] [info] Solved at time: 16.43 s
+[2026-04-30 18:29:35.879] [info] Solved at time: 16.44 s
+[2026-04-30 18:29:35.898] [info] Solved at time: 16.45 s
+[2026-04-30 18:29:35.912] [info] Solved at time: 16.46 s
+[2026-04-30 18:29:35.923] [info] Solved at time: 16.47 s
+[2026-04-30 18:29:35.940] [info] Solved at time: 16.48 s
+[2026-04-30 18:29:35.949] [info] Solved at time: 16.49 s
+[2026-04-30 18:29:35.967] [info] Solved at time: 16.5 s
+[2026-04-30 18:29:35.981] [info] Solved at time: 16.51 s
+[2026-04-30 18:29:35.994] [info] Solved at time: 16.52 s
+[2026-04-30 18:29:36.007] [info] Solved at time: 16.53 s
+[2026-04-30 18:29:36.020] [info] Solved at time: 16.54 s
+[2026-04-30 18:29:36.033] [info] Solved at time: 16.55 s
+[2026-04-30 18:29:36.049] [info] Solved at time: 16.56 s
+[2026-04-30 18:29:36.061] [info] Solved at time: 16.57 s
+[2026-04-30 18:29:36.075] [info] Solved at time: 16.58 s
+[2026-04-30 18:29:36.086] [info] Solved at time: 16.59 s
+[2026-04-30 18:29:36.097] [info] Solved at time: 16.6 s
+[2026-04-30 18:29:36.107] [info] Solved at time: 16.61 s
+[2026-04-30 18:29:36.116] [info] Solved at time: 16.62 s
+[2026-04-30 18:29:36.131] [info] Solved at time: 16.63 s
+[2026-04-30 18:29:36.144] [info] Solved at time: 16.64 s
+[2026-04-30 18:29:36.154] [info] Solved at time: 16.65 s
+[2026-04-30 18:29:36.166] [info] Solved at time: 16.66 s
+[2026-04-30 18:29:36.177] [info] Solved at time: 16.67 s
+[2026-04-30 18:29:36.189] [info] Solved at time: 16.68 s
+[2026-04-30 18:29:36.205] [info] Solved at time: 16.69 s
+[2026-04-30 18:29:36.223] [info] Solved at time: 16.7 s
+[2026-04-30 18:29:36.250] [info] Solved at time: 16.71 s
+[2026-04-30 18:29:36.262] [info] Solved at time: 16.72 s
+[2026-04-30 18:29:36.289] [info] Solved at time: 16.73 s
+[2026-04-30 18:29:36.304] [info] Solved at time: 16.74 s
+[2026-04-30 18:29:36.321] [info] Solved at time: 16.75 s
+[2026-04-30 18:29:36.340] [info] Solved at time: 16.76 s
+[2026-04-30 18:29:36.360] [info] Solved at time: 16.77 s
+[2026-04-30 18:29:36.373] [info] Solved at time: 16.78 s
+[2026-04-30 18:29:36.394] [info] Solved at time: 16.79 s
+[2026-04-30 18:29:36.412] [info] Solved at time: 16.8 s
+[2026-04-30 18:29:36.431] [info] Solved at time: 16.81 s
+[2026-04-30 18:29:36.463] [info] Solved at time: 16.82 s
+[2026-04-30 18:29:36.481] [info] Solved at time: 16.83 s
+[2026-04-30 18:29:36.494] [info] Solved at time: 16.84 s
+[2026-04-30 18:29:36.505] [info] Solved at time: 16.85 s
+[2026-04-30 18:29:36.521] [info] Solved at time: 16.86 s
+[2026-04-30 18:29:36.539] [info] Solved at time: 16.87 s
+[2026-04-30 18:29:36.553] [info] Solved at time: 16.88 s
+[2026-04-30 18:29:36.575] [info] Solved at time: 16.89 s
+[2026-04-30 18:29:36.588] [info] Solved at time: 16.9 s
+[2026-04-30 18:29:36.605] [info] Solved at time: 16.91 s
+[2026-04-30 18:29:36.614] [info] Solved at time: 16.92 s
+[2026-04-30 18:29:36.623] [info] Solved at time: 16.93 s
+[2026-04-30 18:29:36.636] [info] Solved at time: 16.94 s
+[2026-04-30 18:29:36.654] [info] Solved at time: 16.95 s
+[2026-04-30 18:29:36.679] [info] Solved at time: 16.96 s
+[2026-04-30 18:29:36.692] [info] Solved at time: 16.97 s
+[2026-04-30 18:29:36.706] [info] Solved at time: 16.98 s
+[2026-04-30 18:29:36.722] [info] Solved at time: 16.99 s
+[2026-04-30 18:29:36.742] [info] Solved at time: 17.0 s
+[2026-04-30 18:29:36.762] [info] Wrote IK with IMU tracking results to: 'walking_motion.sto'.
+[2026-04-30 18:39:56.922] [info] Updating Model file from 40000 to latest format...
+[2026-04-30 18:39:56.932] [info] Loaded model OpenSense_Subject from file C:\Users\mingyu\Documents\OpenSim\4.5\Models\Rajagopal_OpenSense\Rajagopal2015_opensense.osim
