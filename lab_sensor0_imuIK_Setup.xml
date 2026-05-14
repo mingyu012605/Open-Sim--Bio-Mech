@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<OpenSimDocument Version="40000">
+	<!-- OpenSim 4.x 설정 파일 시작 -->
+	<IMUInverseKinematicsTool>
+		<!-- IMU Inverse Kinematics Tool 실행 -->
+		<model_file>Rajagopal2015_opensense_calibrated.osim</model_file>
+		<!-- 어떤 몸/skeleton model을 쓸지 정함 -->
+		<results_directory>.</results_directory>
+		<!-- 결과를 현재 폴더에 저장 -->
+		<time_range>0 31</time_range>
+		<!-- 0초부터 31초까지 계산 -->
+		<output_motion_file>lab_knee_tibia_motion.sto</output_motion_file>
+		<!-- 만들어질 결과 motion 파일 이름 -->
+		<report_errors>false</report_errors>
+		<!-- 자세한 error report 파일은 만들지 않음 -->
+		<sensor_to_opensim_rotations>-1.5707963267948966 0 0</sensor_to_opensim_rotations>
+		<!-- 센서 좌표축을 OpenSim 좌표축에 맞추기 위해 X축 기준 -90도 회전 -->
+		<orientations_file>lab_knee_tibia_orientations.sto</orientations_file>
+		<!-- input으로 사용할 IMU orientation 파일 -->
+	</IMUInverseKinematicsTool>
+</OpenSimDocument>
